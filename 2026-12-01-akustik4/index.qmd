@@ -1,0 +1,386 @@
+---
+title: Akustik IV
+subtitle: Didaktik/Methodik Gesang
+author: Julian Popken
+institute: HMTM Hannover
+date: 01 12 2026
+date-format: "DD.MM.YYYY"
+from: markdown+emoji
+#validate-yaml: true
+#citeproc: true
+bibliography: ../references.bib
+    #monografien: monografien.bib
+    #medien: medien.bib
+format: 
+   revealjs:
+       lang: de-DE
+       title-slide-attributes:
+         #data-background-color: "#0FA3B1"
+         data-footer: Test
+         data-background-image: "../assets/degas_la-repetition-de-chant_1877.png"
+         data-background-size: "cover"
+         data-background-opacity: "0.4"
+       #width: 1920
+       #height: 1020
+       slide-number: c
+       slide-level: 4
+       sc-sb-title: true
+       chalkboard:
+         buttons: false
+         theme: whiteboard
+       lightbox: true
+       #subtitle-as-header: true
+       #navigation-mode: vertical
+       controls-layout: bottom-right
+       controls-tutorial: true
+       toc: true
+       toc-depth: 2
+       toc-title: Inhalt
+       theme: hmtmh
+       #transition: slide
+       #transition-speed: fast
+       background-transition: fade
+       incremental: true
+       logo: ../assets/00-HMTMH-Logo-1.png
+       footer: Akustik IV | 01.12.2026 | Julian Popken
+       footer-logo-link: https://hmtm-hannover.de
+       #header: Einführung Didaktik/Methodik
+       #header-logo: ../assets/00-HMTMH-Logo-1.png
+       #header-logo-link: https://hmtm-hannover.de
+       auto-stretch: true
+       #center: true
+       #cap-location: margin
+       #link-external-icon: true
+       link-external-newwindow: true
+       reference-location: document
+       
+reveal-plugins:
+  - RevealConfetti
+  - editable
+filters:
+  - reveal-header
+  - confetti
+  - editable
+  #- multibib
+---
+
+## Wiederholung {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+### Geschichte der Gesangspädagogik III - Mittelalter {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Ergänzung Antike
+
+::::{.columns}
+
+:::{.column width="40%"}
+![](../assets/fehlow_galenus_s10.png)
+
+:::{style="font-size: 20px; margin-top: -40px"}
+[Claudius Galenus (129-199 u. Z.)]()
+:::
+:::
+
+:::{.column width="4%"}
+
+:::
+
+:::{.column width="48%" .fragment style="font-size: 0.75em;"}
+- Griechischer Anatom, Arzt u. a. in Pergamon, später Rom
+- Zunächst u. a. Gladiatorenarzt, später Leibarzt römischer Kaiser (Mark Aurel, Lucius Verus, Commodus u.a.)
+- Kehlkopfstudien durch Tiersektionen: Prägt Begriff der *Glottis*
+- [*Glottis*]{style="color: red;"} [= Spalt zwischen den beiden Stimmlippen]{.fragment} 
+:::
+
+::::
+
+:::{.notes}
+- War das Wissen um die physiologischen Vorgänge bei der Stimmgebung in der Antike noch reichlich verschwommen, so begründete erst im 2. Jahrhundert n. Chr. Claudius Galenus (129-199 n. Chr.) (Abb. 1), „der aus Griechenland stammende Leibarzt des römischen Kaisers Marcus Aurelius, die Wissenschaft vom Kehlkopf durch eine Beschreibung der  Stimmbänder, dem bei der Öffnung der Stimmlippen gebildeten Spalt hat er den Namen Glottis gegeben.“2
+:::
+
+
+
+
+#### Definition Europäisches "Mittelalter"
+
+::::{.columns}
+
+:::{.column width="48%"}
+- Grobe Zeitspanne 500-1500 u. Z.
+
+- Wertende Bezeichnung als *medium aevum* erst später ab der Renaissance
+
+- Europäische Perspektive!
+:::
+
+:::{.column width="4%"}
+:::
+
+:::{.column width="48%"}
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg/960px-Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=thumbnail){width="65%"}
+
+:::{style="font-size: 20px; margin-top: -30px"}
+[1412-1416](https://de.wikipedia.org/wiki/Tr%C3%A8s_Riches_Heures)
+:::
+:::
+
+::::
+
+#### Sekundärliteratur
+
+::::{.columns}
+
+:::{.column width="35%"}
+![](https://m.media-amazon.com/images/I/61-zPo8F64L._AC_UF894,1000_QL80_.jpg)
+
+:::{style="font-size: 20px; margin-top: -30px"}
+[@grout2019]
+:::
+:::
+
+:::{.column width="20%"}
+:::
+
+:::{.column width="35%"}
+![](https://m.media-amazon.com/images/I/91r1fQFQiwL._SL1500_.jpg)
+
+:::{style="font-size: 20px; margin-top: -30px"}
+([Tuchman 1980]())
+:::
+:::
+
+::::
+
+#### Cantus Romanus (4. bis 9. Jahrhundert)
+
+- Einstimmiger, zunächst unbegleiteter liturgischer Gesang der frühen christlich-römischen Kirche.
+- Überwiegend solistisch vorgetragen, später *responsorisch* und *antiphonal*
+- Lateinische Texte, überwiegend aus der Bibel und den Psalmen.
+- Tief verwurzelt in der jüdischen Tradition (Jubilus, Melismatik)
+
+:::{.notes}
+Zentrale Einflüsse aus dem Judentum
+
+In den ersten christlichen Jahrhunderten entstanden unter den Einflüssen der jüdischen Ritualmusik einfache Melodien; deren Vortrag blieb meist auf Solisten beschränkt, die in der Lage waren, alle Verse eines Psalmes in einem Zug vorzutragen. Diese Gesänge waren meist syllabisch, es wurden vereinzelt aber auch schon Melismen verwendet. Am Ende des 4. Jahrhunderts begann die Gemeinde mit einfachen, kurzen Gesängen auf die solistischen Gesänge zu antworten (Responsorium). Mit der Entstehung von Mönchsorden gab es während der Gottesdienste viele Sänger, die die Psalmen auswendig kannten, so dass diese sich regelmäßig in zwei Chöre aufteilen konnten und abwechselnd sangen
+
+• Psalmodie (Psalmenvortrag): Das Singen und Rezitieren von Psalmen auf festen Rezitationstönen (Lektionstönen) mit einfachen Anfangs- und Schlussfloskeln stammt unmittelbar aus der jüdischen Gebetspraxis.
+• Responsorial- und Antiphonalgesang: Der Wechselgesang zwischen einem Vorsänger (Kantor) und der Gemeinde (responsorisch) oder zwischen zwei Chören (antiphonal) wurde aus der Synagoge in die römische Liturgie übertragen.
+• Kantillation (musikalische Textdeklamation): Die Art, heilige Texte in einem erhöhten, melodischen Sprechgesang vorzutragen, um den Sinn der Worte hervorzuheben, geht auf die jüdische Schriftlesung zurück.
+• Jubilus und Melismen: Ausgedehnte Tonfolgen auf einer einzelnen Silbe – besonders beim hebräischen Ausruf Halleluja – haben Vorbilder in den ekstatischen Lobgesängen der jüdischen Tradition.
+• Verzicht auf Instrumente: Nach der Zerstörung des Jerusalemer Tempels (70 n. Chr.) verzichtete der synagogale Gottesdienst aus Trauer weitgehend auf Musikinstrumente – ein Prinzip, das der Cantus Romanus mit seiner reinen Vokalmusik übernahm.
+:::
+
+
+#### Melismatik/Syllabik
+
+![](../assets/fehlow_alleluia-vokalise_s11.png)
+
+- *Melismatischer* Gesang: Mehrere Töne pro Silbe
+
+- *Syllabischer* Gesang: Ein Ton pro Silbe
+
+
+
+#### Gregorianischer Choral
+
+::::{.columns}
+
+:::{.column width="48%" style="font-size: 0.75em;"}
+- Zuschreibung an Papst Gregor I. "Der Große" (ca. 540-604) im 9. Jhd.
+- Eigentliche Komponisten und Bearbeiter nicht namentlich überliefert
+- Gregor I. zugeschrieben: Gründung der ersten päpstlichen *Schola Cantorum* (7 Mitglieder)
+:::
+
+:::{.column width="45%"}
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Gregory_I_-_Antiphonary_of_Hartker_of_Sankt_Gallen.jpg/960px-Gregory_I_-_Antiphonary_of_Hartker_of_Sankt_Gallen.jpg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
+:::{style="font-size: 20px; margin-top: -30px"}
+ca. 1000
+:::
+:::
+
+::::
+
+:::{.notes}
+• Späte Legendenbildung: Die Zuschreibung an Gregor den Großen taucht erst rund 200 Jahre nach seinem Tod auf. Besonders Johannes Diaconus prägte um 870 in seiner Gregor-Biografie das Bild des Papstes als Schöpfer der Gesänge (oft mit dem Motiv einer Taube, die ihm die Melodien eingibt).
+• Politischer Zweck im Frankenreich: Pippin und Karl der Große förderten die Vereinheitlichung der Liturgie nach römischem Vorbild. Die Verbindung zu einem berühmten römischen Papst verlieh dem Repertoire Autorität und Einheitlichkeit.
+• Anonyme Entstehung: Die eigentlichen Komponisten und Bearbeiter der Gesänge sind nicht namentlich überliefert; der Choral wuchs über Jahrhunderte durch mündliche Weitergabe und Bearbeitung.
+
+Was wirklich geschah
+
+• Römische Wurzeln: Um das 7./8. Jahrhundert existierte in Rom bereits ein liturgisches Repertoire (oft als altrömischer Choral bezeichnet) und eine Schola cantorum.
+• Fränkische Umgestaltung: Ab etwa der Mitte des 8. Jahrhunderts kamen römische Gesänge ins Frankenreich und wurden dort von fränkischen Kantoren umgeformt und weiterentwickelt. Im Vergleich zum altrömischen Repertoire wirkt der gregorianische Choral oft straffer und komprimierter.
+• Verschriftlichung: Erst ab dem 9. Jahrhundert setzte eine breitere schriftliche Überlieferung mit Neumen ein, die das Repertoire fixierte.
+:::
+
+#### Sänger- und Schreibschulen des mittelalterlichen Chorals
+
+![](../assets/fehlow-karte-singschulen-choral_s309.png){width="40%"}
+
+:::{style="font-size: 20px; margin-top: -30px"}
+@fehlow2009
+:::
+
+#### Neumen 
+
+- (griechisch νεῦμα *neuma*, deutsch ‚Wink‘)
+
+![](../assets/neumen.jpg){.fragment}
+
+
+
+:::{.notes}
+EINZELNE TÖNE ODER AUCH TONFOLGEN
+
+Der größte Unterschied der Neumen zu den Noten, die wir heute benutzen: ein Neumen-Zeichen kann nicht nur einen Ton darstellen, sondern auch eine Folge von zwei oder drei Tönen. Die Neumen-Schreiber des Mittelalters schöpften dazu aus einem großen Pool verschiedener Zeichen. Jedes dieser Zeichen steht für eine bestimmte Tonfolge: zum Beispiel gibt es eine spezielle Neume für die Folge Hochton – Tiefton – Hochton, oder eine andere für die Folge tief – höher – noch höher. Die exakte Tonhöhe zeigen die meisten Neumenschriften nicht an.
+MÜNDLICH VERSUS SCHRIFTLICH
+
+Warum aber begann man im 9. Jahrhundert, den gregorianischen Choral mit Neumen aufzuschreiben? Die liturgische Musik wurde im frühen Mittelalter mündlich weitergetragen: Die älteren Mönche unterrichteten die jüngeren und brachten ihnen alle Choräle bei. Eigentlich hätte man also diese Gesänge gar nicht aufzeichnen müssen – sie waren bekannt. Nun war es aber so, dass der Choral überall in Europa etwas anders gesungen wurde. Als die Karolinger im 9. Jahrhundert den größten Teil des Kontinents unter ihrer Herrschaft vereinten, wollten sie auch einen einheitlichen Gottesdienst einführen. Sie erklärten den römischen Ritus zur verbindlichen Form und schickten Mönche aus, ihn überall zu lehren.
+FÜR DIE EWIGKEIT NOTIERT
+
+Neuerlerntes bleibt nicht so leicht hängen wie das gewohnte – deshalb behalf man sich mit Melodiezeichen als Gedächtnisstütze. Die Neumen waren der Anstoß zu einem Phänomen, das es in dieser Form nur in Europa gibt: einer Musikpraxis, die bis heute auf dem scheinbar widersinnigen Unterfangen beruht, etwas so flüchtiges wie Töne durch Schriftzeichen einfangen zu wollen.
+:::
+
+#### Johanneshymnus in moderner Quadratnotation
+
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ut_queant_laxis_Gregorian_notation_Benedictine_tradition.gif/1920px-Ut_queant_laxis_Gregorian_notation_Benedictine_tradition.gif?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail){.r-stretch}
+
+
+
+#### Guido von Arezzo (ca. 992-1050)
+
+::::{.columns}
+
+:::{.column width="50%" .fragment style="font-size: 0.75em;"}
+- Benediktinermönch und Musiktheoretiker
+- Hauptwerk *Micrologus de disciplina artis musicae* (Kirchentonarten und Intervalle)
+- Entwickelt Musiknotation basierend auf vier Linien im Terzabstand
+:::
+
+:::{.column width="50%"}
+![](https://upload.wikimedia.org/wikipedia/commons/5/53/Guido_van_Arezzo.jpg?utm_source=als.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
+:::
+
+::::
+
+:::{.notes}
+- Monochord
+:::
+
+
+
+
+
+
+#### Hexachorde
+
+- Grundlage/Tonvorrat zum Erlernen der gregorianischen Choräle
+
+- Folge von sechs Tönen von C, F oder G ausgehend
+- 2 Ganztonschritte, 1 Halbtonschritt, 2 Ganztonschritte 
+
+<br>
+
+- *hexachordum naturale* (natürliches Hexachord) C-D-E-F-G-A
+- *hexachordum molle* (weiches Hexachord) F-G-A-B-C-D
+- *hexachordum durum* (hartes Hexachord) G-A-H-C-D-E.
+
+#### Johanneshymnus in moderner Quadratnotation
+
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ut_queant_laxis_Gregorian_notation_Benedictine_tradition.gif/1920px-Ut_queant_laxis_Gregorian_notation_Benedictine_tradition.gif?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail){.r-stretch}
+
+#### Solmisationssilben aus dem Johanneshymnus {.smaller}
+
+<br>
+
+| Tonsilbe             | Lateinischer Text       | Deutsche Übersetzung                 |
+| -------------------- | ----------------------- | ------------------------------------ |
+| **Ut** _(später Do)_ | **Ut** queant laxis     | Auf dass mit lockeren (Stimmbändern) |
+| **Re**               | **re**sonare fibris     | zum Klingen bringen können           |
+| **Mi**               | **Mi**ra gestorum       | die Wunder deiner Taten              |
+| **Fa**               | **fa**muli tuorum,      | deine Diener,                        |
+| **Sol**              | **Sol**ve polluti       | löse der befleckten                  |
+| **La**               | **la**bii reatum,       | Lippe Schuld,                        |
+| **Si** _(ergänzt)_   | **S**ancte **I**oannes. | Heiliger Johannes.                   |
+
+#### Guidonische Hand (Arezzo nur zugeschrieben)
+
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Guidonian_hand.jpg/960px-Guidonian_hand.jpg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail){.r-stretch}
+
+#### Moderne Darstellung
+
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Guidonischehand.gif/500px-Guidonischehand.gif?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
+
+
+
+
+
+
+### Praktische Methodik {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+## Akustik IV {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Teiltöne, Partialtöne, Obertöne
+
+- Durch Reflexionen entstehen Überlagerungen. Eine Saite oder Stimmlippe schwingt gleichzeitig nicht nur in der vollen Länge, sondern auch in der Hälfte, im Drittel etc.
+
+- U. a. dadurch entstehen die **Teiltöne**, auch Partialtöne (inklusive des Grundtons!) oder Obertöne genannt.
+
+#### Teilton-/Obertonreihe
+
+![](../assets/Obertonreihe.png){width="80%"}
+
+- Bei der Zählung beachten: Der Grundton ist 1. Teilton, aber nicht 1. Oberton (sondern quasi „nullter“= F0, Grundtonfrequenz). 
+
+- Obertöne sind alle Töne oberhalb des Grundtons. Die Nummerierung der Obertöne ist daher immer um 1 niedriger als die der Teiltöne.
+
+
+#### Faktoren für Anzahl/Ausprägung der Obertöne
+
+- F0: Frequenz des Grundtons (=Grundfrequenz)
+- Amplitude/Lautstärke
+- Register auf Larynxebene (Voll-/Randstimme, Falsett etc.)
+- Stimmschluss (Schlussquotient u. a.)
+- Unterschiede Frauen-/Männerstimme?
+
+#### Software-Empfehlung für Visualisierung der Stimme
+
+- KTH Stockholm:
+   - RTSect (Schallspektrum)
+   - Madde (Stimmsynthesizer)
+
+. . .
+
+Download kostenfrei unter [www.tolvan.com](www.tolvan.com)
+
+#### Spektografie Bariton [a] 200 Hz (RTsect)
+
+![](../assets/Rtsect%20A%20Bariton%20(Richter).png){.r-stretch}
+
+#### Formanten
+
+- Vokaltrakt: "Resonator mit Filterwirkung" (Richter 2012)
+- Überträgt bestimmte Frequenzen besser als andere.
+- Amplitude der Obertöne nahe der Resonanzfrequenzen besonders groß. 
+- Diese Vokaltraktresonanzen werden **Formanten** (lat. _formans_ = bildend) genannt.
+   - Spitzen / Peaks akustischer Energie
+
+#### Wichtigste Formanten des Ansatzrohrs{.smaller}
+
+- Fünf **Formanten F1-F5** für den menschlichen  Stimmklang relevant.
+   - **F1** und **F2**: Erkennbarkeit und Qualität der Vokale (**Vokalformanten**).
+   - **F3 - F5**: Timbre (persönlicher Stimmklang) und **Tragfähigkeit** der Stimme.
+
+- Die Formantfrequenzen sind von der **Länge** und **Weite** des Ansatzrohres abhängig. 
+
+- Besonders die Weite ist stark abhängig von Kiefer- und Lippenöffnung sowie Zungenform.
+
+#### Vokalformanten F1 + F2
+
+![](../assets/Vokalformanten%20(Richter).png){.r-stretch}
+
+#### Fragen?
+
+![](../assets/Omega.jpg){.r-stretch}
+
+#### Quellen/Medien
+
