@@ -315,9 +315,15 @@ Neuerlerntes bleibt nicht so leicht hängen wie das gewohnte – deshalb behalf 
 
 
 
-### Praktische Methodik {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+## Praktische Methodik {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+
 
 ## Akustik IV {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Vokaltraktmodelle
+
+{{< video https://youtu.be/2N5q85G3ydk?si=esWgP0W33oCOfFzQ&t=312 width="100%" height="80%" >}}
 
 #### Teiltöne, Partialtöne, Obertöne
 
@@ -377,6 +383,91 @@ Download kostenfrei unter [www.tolvan.com](www.tolvan.com)
 #### Vokalformanten F1 + F2
 
 ![](../assets/Vokalformanten%20(Richter).png){.r-stretch}
+
+#### Vokalausgleich
+
+- Ausgleich/Angleich der verschiedenen Vokalformant-Konfigurationen.
+   - Vokaldreieck wird "kleiner".
+- Ziel: homogener Vokalklang ohne "Ausreißer". Akustisches "Vokallegato".
+- Wesentlicher Vorgang: Tiefstellung des Kehlkopfes!
+- Was ist mit Textverständlichkeit?
+
+:::{.notes}
+Maximale Dramatik durch Modifikation des Vokaltraktes im Gegensatz zu voller Textverständlichkeit.
+:::
+
+####
+
+![](../assets/Vokalausgleich%20Sundberg%20(Richter).png)
+
+#### Formanten F3 - F5
+
+::::{.columns}
+
+:::{.column width="40%"}
+- Maßgeblich für: 
+  - Timbre (Stimmklang)
+  - Stilempfinden (Klassik ggü. CCM)
+  - Tragfähigkeit
+:::
+
+:::{.column width="60%" .fragment}
+![](../assets/Test.png)
+:::
+
+::::
+
+## Formantstrategien {background-color="#0FA3B1"}
+
+#### Tiefe Stimmen: Sängerformantcluster {.smaller}
+
+- Bei nicht zu großem Obertonabstand lassen sich Formanten **F3 - F5** "clustern" = zusammenschieben.
+- Angenäherte Formanten verstärken sich akustisch (Wellenaddition).
+
+. . .
+
+![](../assets/Formantcluster%20nach%20Sundberg.png){width="50%"}
+
+#### Wie? Tiefe Kehle und Pharynxweite entscheidend
+
+- Tiefstellung der Kehle.
+- Querschnitt des Pharynx (Rachen) deutlich weiter als Kehlkopfeingang (Verhältnis **1:6**).
+   - Insbesondere zwischen Kehldeckel und Aryknorpel ("**Vestibül der Kehle**").
+   - Bereich wirkt als eigener Resonator.
+   - Akustisch abgekoppelt vom Rest des Ansatzrohres.
+
+#### "Vestibül der Kehle"
+
+<section>
+  <iframe data-preload class="r-stretch" src="https://human.biodigital.com/viewer/?be=3Wr5&ui-info=false&ui-search=false&ui-reset=true&ui-fullscreen=true&ui-nav=false&ui-tools=true&ui-help=false&ui-chapter-list=false&ui-label-list=true&ui-anatomy-descriptions=false&ui-tutorial=false&disable-scroll=false&uaid=5dVRf"></iframe>
+</section>
+
+---
+
+#### Hohe Stimmen: Formanttuning
+
+- Oft hohe Grundtöne (800 - 1000 Hz), daher weit auseinanderliegende Obertöne.
+
+- Formantclusterung wegen größerer Spreizung der Obertöne nicht sinnvoll möglich.
+
+- F1 liegt in hohen Lagen oft **unter** Grundfrequenz F0!
+
+- Daher: Verstärkung des Grundtons durch Verschiebung von F1 knapp oberhalb von F0.
+
+#### Wie? Erweiterung Kieferöffnung und Mund
+
+- Anheben von F1 durch Öffnung ins klingende [a]
+- Soll Klang "klassisch" bleiben: Alle anderen Vokale in den hohen Lagen nicht so deutlich artikulierbar/verständlich.
+- Ausgleich Textverständlichkeit durch klare Konsonanten. 
+- Publikum ergänzt "Rest" psychoakustisch.
+
+#### Formantstrategien für Tragfähigkeit
+
+![](../assets/S%C3%A4ngerformant.png)
+
+#### Formantspektrum Klassik ggü. CCM
+
+![](../assets/Formant%20CCM%20Klassik.png)
 
 #### Fragen?
 
