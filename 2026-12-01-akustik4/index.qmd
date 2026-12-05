@@ -344,7 +344,7 @@ Neuerlerntes bleibt nicht so leicht hängen wie das gewohnte – deshalb behalf 
 - Obertöne sind alle Töne oberhalb des Grundtons. Die Nummerierung der Obertöne ist daher immer um 1 niedriger als die der Teiltöne.
 
 
-#### Faktoren für Anzahl/Ausprägung der Obertöne
+#### Faktoren für Ausprägung der Obertöne
 
 - F0: Frequenz des Grundtons (=Grundfrequenz)
 - Amplitude/Lautstärke

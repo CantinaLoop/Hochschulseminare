@@ -1,0 +1,232 @@
+---
+title: Akustik IV
+subtitle: Didaktik/Methodik Gesang
+author: Julian Popken
+institute: HMTM Hannover
+date: 08 12 2026
+date-format: "DD.MM.YYYY"
+from: markdown+emoji
+#validate-yaml: true
+#citeproc: true
+bibliography: ../references.bib
+    #monografien: monografien.bib
+    #medien: medien.bib
+format: 
+   revealjs:
+       lang: de-DE
+       title-slide-attributes:
+         #data-background-color: "#0FA3B1"
+         data-footer: Test
+         data-background-image: "../assets/degas_la-repetition-de-chant_1877.png"
+         data-background-size: "cover"
+         data-background-opacity: "0.4"
+       #width: 1920
+       #height: 1020
+       slide-number: c
+       slide-level: 4
+       sc-sb-title: true
+       chalkboard:
+         buttons: false
+         theme: whiteboard
+       lightbox: true
+       #subtitle-as-header: true
+       #navigation-mode: vertical
+       controls-layout: bottom-right
+       controls-tutorial: true
+       toc: true
+       toc-depth: 2
+       toc-title: Inhalt
+       theme: hmtmh
+       #transition: slide
+       #transition-speed: fast
+       background-transition: fade
+       incremental: true
+       logo: ../assets/00-HMTMH-Logo-1.png
+       footer: Geschichte IV + Akustik V | 08.12.2026 | Julian Popken
+       footer-logo-link: https://hmtm-hannover.de
+       #header: Einführung Didaktik/Methodik
+       #header-logo: ../assets/00-HMTMH-Logo-1.png
+       #header-logo-link: https://hmtm-hannover.de
+       auto-stretch: true
+       #center: true
+       #cap-location: margin
+       #link-external-icon: true
+       link-external-newwindow: true
+       reference-location: document
+       
+reveal-plugins:
+  - RevealConfetti
+  - editable
+filters:
+  - reveal-header
+  - confetti
+  - editable
+  #- multibib
+---
+
+## Wiederholung {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+
+### Praktische Methodik {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Register / Tonhöhen Männer- und Frauenstimmen
+
+![](../assets/register-tonhoehe-tonleiter_rabine_1994.png){.r-stretch}
+
+
+
+### Akustik IV {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Vokaltraktmodelle
+
+{{< video https://youtu.be/2N5q85G3ydk?si=esWgP0W33oCOfFzQ&t=312 width="100%" height="80%" >}}
+
+#### Teiltöne, Partialtöne, Obertöne
+
+- Durch Reflexionen entstehen Überlagerungen. Eine Saite oder Stimmlippe schwingt gleichzeitig nicht nur in der vollen Länge, sondern auch in der Hälfte, im Drittel etc.
+
+- U. a. dadurch entstehen die **Teiltöne**, auch Partialtöne (inklusive des Grundtons!) oder Obertöne genannt.
+
+#### Teilton-/Obertonreihe
+
+![](../assets/Obertonreihe.png){width="80%"}
+
+- Bei der Zählung beachten: Der Grundton ist 1. Teilton, aber nicht 1. Oberton (sondern quasi „nullter“= F0, Grundtonfrequenz). 
+
+- Obertöne sind alle Töne oberhalb des Grundtons. Die Nummerierung der Obertöne ist daher immer um 1 niedriger als die der Teiltöne.
+
+
+#### Faktoren für Ausprägung der Obertöne
+
+- F0: Frequenz des Grundtons (=Grundfrequenz)
+- Amplitude/Lautstärke
+- Register auf Larynxebene (Voll-/Randstimme, Falsett etc.)
+- Stimmschluss (Schlussquotient u. a.)
+- Unterschiede Frauen-/Männerstimme?
+
+#### Software-Empfehlung für Visualisierung der Stimme
+
+- KTH Stockholm:
+   - RTSect (Schallspektrum)
+   - Madde (Stimmsynthesizer)
+
+. . .
+
+Download kostenfrei unter [www.tolvan.com](www.tolvan.com)
+
+#### Spektografie Bariton [a] 200 Hz (RTsect)
+
+![](../assets/Rtsect%20A%20Bariton%20(Richter).png){.r-stretch}
+
+## Akustik V {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Formanten
+
+- Vokaltrakt: "Resonator mit Filterwirkung" (Richter 2012)
+- Überträgt bestimmte Frequenzen besser als andere.
+- Amplitude der Obertöne nahe der Resonanzfrequenzen besonders groß. 
+- Diese Vokaltraktresonanzen werden **Formanten** (lat. _formans_ = bildend) genannt.
+   - Spitzen / Peaks akustischer Energie
+
+#### Wichtigste Formanten des Ansatzrohrs{.smaller}
+
+- Fünf **Formanten F1-F5** für den menschlichen  Stimmklang relevant.
+   - **F1** und **F2**: Erkennbarkeit und Qualität der Vokale (**Vokalformanten**).
+   - **F3 - F5**: Timbre (persönlicher Stimmklang) und **Tragfähigkeit** der Stimme.
+
+- Die Formantfrequenzen sind von der **Länge** und **Weite** des Ansatzrohres abhängig. 
+
+- Besonders die Weite ist stark abhängig von Kiefer- und Lippenöffnung sowie Zungenform.
+
+#### Vokalformanten F1 + F2
+
+![](../assets/Vokalformanten%20(Richter).png){.r-stretch}
+
+#### Vokalausgleich
+
+- Ausgleich/Angleich der verschiedenen Vokalformant-Konfigurationen.
+   - Vokaldreieck wird "kleiner".
+- Ziel: homogener Vokalklang ohne "Ausreißer". Akustisches "Vokallegato".
+- Wesentlicher Vorgang: Tiefstellung des Kehlkopfes!
+- Was ist mit Textverständlichkeit?
+
+:::{.notes}
+Maximale Dramatik durch Modifikation des Vokaltraktes im Gegensatz zu voller Textverständlichkeit.
+:::
+
+####
+
+![](../assets/Vokalausgleich%20Sundberg%20(Richter).png)
+
+#### Formanten F3 - F5
+
+::::{.columns}
+
+:::{.column width="40%"}
+- Maßgeblich für: 
+  - Timbre (Stimmklang)
+  - Stilempfinden (Klassik ggü. CCM)
+  - Tragfähigkeit
+:::
+
+:::{.column width="60%" .fragment}
+![](../assets/Test.png)
+:::
+
+::::
+
+## Formantstrategien {background-color="#0FA3B1"}
+
+#### Tiefe Stimmen: Sängerformantcluster {.smaller}
+
+- Bei nicht zu großem Obertonabstand lassen sich Formanten **F3 - F5** "clustern" = zusammenschieben.
+- Angenäherte Formanten verstärken sich akustisch (Wellenaddition).
+
+. . .
+
+![](../assets/Formantcluster%20nach%20Sundberg.png){width="50%"}
+
+#### Wie? Tiefe Kehle und Pharynxweite entscheidend
+
+- Tiefstellung der Kehle.
+- Querschnitt des Pharynx (Rachen) deutlich weiter als Kehlkopfeingang (Verhältnis **1:6**).
+   - Insbesondere zwischen Kehldeckel und Aryknorpel ("**Vestibül der Kehle**").
+   - Bereich wirkt als eigener Resonator.
+   - Akustisch abgekoppelt vom Rest des Ansatzrohres.
+
+#### "Vestibül der Kehle"
+
+<iframe data-preload class="r-stretch" src="https://human.biodigital.com/viewer/?be=3Wr5&ui-info=false&ui-search=false&ui-reset=true&ui-fullscreen=true&ui-nav=false&ui-tools=true&ui-help=false&ui-chapter-list=false&ui-label-list=true&ui-anatomy-descriptions=false&ui-tutorial=false&disable-scroll=false&uaid=5dVRf"></iframe>
+
+
+#### Hohe Stimmen: Formanttuning
+
+- Oft hohe Grundtöne (800 - 1000 Hz), daher weit auseinanderliegende Obertöne.
+
+- Formantclusterung wegen größerer Spreizung der Obertöne nicht sinnvoll möglich.
+
+- F1 liegt in hohen Lagen oft **unter** Grundfrequenz F0!
+
+- Daher: Verstärkung des Grundtons durch Verschiebung von F1 knapp oberhalb von F0.
+
+#### Wie? Erweiterung Kieferöffnung und Mund
+
+- Anheben von F1 durch Öffnung ins klingende [a]
+- Soll Klang "klassisch" bleiben: Alle anderen Vokale in den hohen Lagen nicht so deutlich artikulierbar/verständlich.
+- Ausgleich Textverständlichkeit durch klare Konsonanten. 
+- Publikum ergänzt "Rest" psychoakustisch.
+
+#### Formantstrategien für Tragfähigkeit
+
+![](../assets/S%C3%A4ngerformant.png)
+
+#### Formantspektrum Klassik ggü. CCM
+
+![](../assets/Formant%20CCM%20Klassik.png)
+
+#### Fragen?
+
+![](../assets/Omega.jpg){.r-stretch}
+
+#### Quellen/Medien
+

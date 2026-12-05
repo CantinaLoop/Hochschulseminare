@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="de-DE"><head>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/quarto-contrib/reveal-header-1.0.0/add_header.js" defer="true"></script>
+<link href="../site_libs/quarto-contrib/reveal-header-1.0.0/add_header.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/sc-sb-title-1.0.0/sc_sb_title.js" defer="true"></script>
+<link href="../site_libs/quarto-contrib/grid-no-htext-1.0.0/grid_no_htext.css" rel="stylesheet">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.9.38">
+
+  <meta name="author" content="Julian Popken">
+  <title>Vorlesung Didaktik/Methodik – Akustik IV</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-6fb681a4d01bc4290acd21addd28092a.css">
+  <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+  <script>
+  window._input_file = new TextDecoder('utf-8').decode(
+    Uint8Array.from(atob('LS0tCnRpdGxlOiBBa3VzdGlrIElWCnN1YnRpdGxlOiBEaWRha3Rpay9NZXRob2RpayBHZXNhbmcKYXV0aG9yOiBKdWxpYW4gUG9wa2VuCmluc3RpdHV0ZTogSE1UTSBIYW5ub3ZlcgpkYXRlOiAwOCAxMiAyMDI2CmRhdGUtZm9ybWF0OiAiREQuTU0uWVlZWSIKZnJvbTogbWFya2Rvd24rZW1vamkKI3ZhbGlkYXRlLXlhbWw6IHRydWUKI2NpdGVwcm9jOiB0cnVlCmJpYmxpb2dyYXBoeTogLi4vcmVmZXJlbmNlcy5iaWIKICAgICNtb25vZ3JhZmllbjogbW9ub2dyYWZpZW4uYmliCiAgICAjbWVkaWVuOiBtZWRpZW4uYmliCmZvcm1hdDogCiAgIHJldmVhbGpzOgogICAgICAgbGFuZzogZGUtREUKICAgICAgIHRpdGxlLXNsaWRlLWF0dHJpYnV0ZXM6CiAgICAgICAgICNkYXRhLWJhY2tncm91bmQtY29sb3I6ICIjMEZBM0IxIgogICAgICAgICBkYXRhLWZvb3RlcjogVGVzdAogICAgICAgICBkYXRhLWJhY2tncm91bmQtaW1hZ2U6ICIuLi9hc3NldHMvZGVnYXNfbGEtcmVwZXRpdGlvbi1kZS1jaGFudF8xODc3LnBuZyIKICAgICAgICAgZGF0YS1iYWNrZ3JvdW5kLXNpemU6ICJjb3ZlciIKICAgICAgICAgZGF0YS1iYWNrZ3JvdW5kLW9wYWNpdHk6ICIwLjQiCiAgICAgICAjd2lkdGg6IDE5MjAKICAgICAgICNoZWlnaHQ6IDEwMjAKICAgICAgIHNsaWRlLW51bWJlcjogYwogICAgICAgc2xpZGUtbGV2ZWw6IDQKICAgICAgIHNjLXNiLXRpdGxlOiB0cnVlCiAgICAgICBjaGFsa2JvYXJkOgogICAgICAgICBidXR0b25zOiBmYWxzZQogICAgICAgICB0aGVtZTogd2hpdGVib2FyZAogICAgICAgbGlnaHRib3g6IHRydWUKICAgICAgICNzdWJ0aXRsZS1hcy1oZWFkZXI6IHRydWUKICAgICAgICNuYXZpZ2F0aW9uLW1vZGU6IHZlcnRpY2FsCiAgICAgICBjb250cm9scy1sYXlvdXQ6IGJvdHRvbS1yaWdodAogICAgICAgY29udHJvbHMtdHV0b3JpYWw6IHRydWUKICAgICAgIHRvYzogdHJ1ZQogICAgICAgdG9jLWRlcHRoOiAyCiAgICAgICB0b2MtdGl0bGU6IEluaGFsdAogICAgICAgdGhlbWU6IGhtdG1oCiAgICAgICAjdHJhbnNpdGlvbjogc2xpZGUKICAgICAgICN0cmFuc2l0aW9uLXNwZWVkOiBmYXN0CiAgICAgICBiYWNrZ3JvdW5kLXRyYW5zaXRpb246IGZhZGUKICAgICAgIGluY3JlbWVudGFsOiB0cnVlCiAgICAgICBsb2dvOiAuLi9hc3NldHMvMDAtSE1UTUgtTG9nby0xLnBuZwogICAgICAgZm9vdGVyOiBHZXNjaGljaHRlIElWICsgQWt1c3RpayBWIHwgMDguMTIuMjAyNiB8IEp1bGlhbiBQb3BrZW4KICAgICAgIGZvb3Rlci1sb2dvLWxpbms6IGh0dHBzOi8vaG10bS1oYW5ub3Zlci5kZQogICAgICAgI2hlYWRlcjogRWluZsO8aHJ1bmcgRGlkYWt0aWsvTWV0aG9kaWsKICAgICAgICNoZWFkZXItbG9nbzogLi4vYXNzZXRzLzAwLUhNVE1ILUxvZ28tMS5wbmcKICAgICAgICNoZWFkZXItbG9nby1saW5rOiBodHRwczovL2htdG0taGFubm92ZXIuZGUKICAgICAgIGF1dG8tc3RyZXRjaDogdHJ1ZQogICAgICAgI2NlbnRlcjogdHJ1ZQogICAgICAgI2NhcC1sb2NhdGlvbjogbWFyZ2luCiAgICAgICAjbGluay1leHRlcm5hbC1pY29uOiB0cnVlCiAgICAgICBsaW5rLWV4dGVybmFsLW5ld3dpbmRvdzogdHJ1ZQogICAgICAgcmVmZXJlbmNlLWxvY2F0aW9uOiBkb2N1bWVudAogICAgICAgCnJldmVhbC1wbHVnaW5zOgogIC0gUmV2ZWFsQ29uZmV0dGkKICAtIGVkaXRhYmxlCmZpbHRlcnM6CiAgLSByZXZlYWwtaGVhZGVyCiAgLSBjb25mZXR0aQogIC0gZWRpdGFibGUKICAjLSBtdWx0aWJpYgotLS0KCiMjIFdpZWRlcmhvbHVuZyB7YmFja2dyb3VuZC1pbWFnZT0iLi4vYXNzZXRzL2RlZ2FzX2xhLXJlcGV0aXRpb24tZGUtY2hhbnRfMTg3Ny5wbmciIGJhY2tncm91bmQtb3BhY2l0eT0iMC40In0KCgojIyMgUHJha3Rpc2NoZSBNZXRob2RpayB7YmFja2dyb3VuZC1pbWFnZT0iLi4vYXNzZXRzL2RlZ2FzX2xhLXJlcGV0aXRpb24tZGUtY2hhbnRfMTg3Ny5wbmciIGJhY2tncm91bmQtb3BhY2l0eT0iMC40In0KCiMjIyMgUmVnaXN0ZXIgLyBUb25ow7ZoZW4gTcOkbm5lci0gdW5kIEZyYXVlbnN0aW1tZW4KCiFbXSguLi9hc3NldHMvcmVnaXN0ZXItdG9uaG9laGUtdG9ubGVpdGVyX3JhYmluZV8xOTk0LnBuZyl7LnItc3RyZXRjaH0KCgoKIyMjIEFrdXN0aWsgSVYge2JhY2tncm91bmQtaW1hZ2U9Ii4uL2Fzc2V0cy9kZWdhc19sYS1yZXBldGl0aW9uLWRlLWNoYW50XzE4NzcucG5nIiBiYWNrZ3JvdW5kLW9wYWNpdHk9IjAuNCJ9CgojIyMjIFZva2FsdHJha3Rtb2RlbGxlCgp7ezwgdmlkZW8gaHR0cHM6Ly95b3V0dS5iZS8yTjVxODVHM3lkaz9zaT1lc1dnUDBXMzNvQ09mRnpRJnQ9MzEyIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjgwJSIgPn19CgojIyMjIFRlaWx0w7ZuZSwgUGFydGlhbHTDtm5lLCBPYmVydMO2bmUKCi0gRHVyY2ggUmVmbGV4aW9uZW4gZW50c3RlaGVuIMOcYmVybGFnZXJ1bmdlbi4gRWluZSBTYWl0ZSBvZGVyIFN0aW1tbGlwcGUgc2Nod2luZ3QgZ2xlaWNoemVpdGlnIG5pY2h0IG51ciBpbiBkZXIgdm9sbGVuIEzDpG5nZSwgc29uZGVybiBhdWNoIGluIGRlciBIw6RsZnRlLCBpbSBEcml0dGVsIGV0Yy4KCi0gVS4gYS4gZGFkdXJjaCBlbnRzdGVoZW4gZGllICoqVGVpbHTDtm5lKiosIGF1Y2ggUGFydGlhbHTDtm5lIChpbmtsdXNpdmUgZGVzIEdydW5kdG9ucyEpIG9kZXIgT2JlcnTDtm5lIGdlbmFubnQuCgojIyMjIFRlaWx0b24tL09iZXJ0b25yZWloZQoKIVtdKC4uL2Fzc2V0cy9PYmVydG9ucmVpaGUucG5nKXt3aWR0aD0iODAlIn0KCi0gQmVpIGRlciBaw6RobHVuZyBiZWFjaHRlbjogRGVyIEdydW5kdG9uIGlzdCAxLiBUZWlsdG9uLCBhYmVyIG5pY2h0IDEuIE9iZXJ0b24gKHNvbmRlcm4gcXVhc2kg4oCebnVsbHRlcuKAnD0gRjAsIEdydW5kdG9uZnJlcXVlbnopLiAKCi0gT2JlcnTDtm5lIHNpbmQgYWxsZSBUw7ZuZSBvYmVyaGFsYiBkZXMgR3J1bmR0b25zLiBEaWUgTnVtbWVyaWVydW5nIGRlciBPYmVydMO2bmUgaXN0IGRhaGVyIGltbWVyIHVtIDEgbmllZHJpZ2VyIGFscyBkaWUgZGVyIFRlaWx0w7ZuZS4KCgojIyMjIEZha3RvcmVuIGbDvHIgQXVzcHLDpGd1bmcgZGVyIE9iZXJ0w7ZuZQoKLSBGMDogRnJlcXVlbnogZGVzIEdydW5kdG9ucyAoPUdydW5kZnJlcXVlbnopCi0gQW1wbGl0dWRlL0xhdXRzdMOkcmtlCi0gUmVnaXN0ZXIgYXVmIExhcnlueGViZW5lIChWb2xsLS9SYW5kc3RpbW1lLCBGYWxzZXR0IGV0Yy4pCi0gU3RpbW1zY2hsdXNzIChTY2hsdXNzcXVvdGllbnQgdS4gYS4pCi0gVW50ZXJzY2hpZWRlIEZyYXVlbi0vTcOkbm5lcnN0aW1tZT8KCiMjIyMgU29mdHdhcmUtRW1wZmVobHVuZyBmw7xyIFZpc3VhbGlzaWVydW5nIGRlciBTdGltbWUKCi0gS1RIIFN0b2NraG9sbToKICAgLSBSVFNlY3QgKFNjaGFsbHNwZWt0cnVtKQogICAtIE1hZGRlIChTdGltbXN5bnRoZXNpemVyKQoKLiAuIC4KCkRvd25sb2FkIGtvc3RlbmZyZWkgdW50ZXIgW3d3dy50b2x2YW4uY29tXSh3d3cudG9sdmFuLmNvbSkKCiMjIyMgU3Bla3RvZ3JhZmllIEJhcml0b24gW2FdIDIwMCBIeiAoUlRzZWN0KQoKIVtdKC4uL2Fzc2V0cy9SdHNlY3QlMjBBJTIwQmFyaXRvbiUyMChSaWNodGVyKS5wbmcpey5yLXN0cmV0Y2h9CgojIyBBa3VzdGlrIFYge2JhY2tncm91bmQtaW1hZ2U9Ii4uL2Fzc2V0cy9kZWdhc19sYS1yZXBldGl0aW9uLWRlLWNoYW50XzE4NzcucG5nIiBiYWNrZ3JvdW5kLW9wYWNpdHk9IjAuNCJ9CgojIyMjIEZvcm1hbnRlbgoKLSBWb2thbHRyYWt0OiAiUmVzb25hdG9yIG1pdCBGaWx0ZXJ3aXJrdW5nIiAoUmljaHRlciAyMDEyKQotIMOcYmVydHLDpGd0IGJlc3RpbW10ZSBGcmVxdWVuemVuIGJlc3NlciBhbHMgYW5kZXJlLgotIEFtcGxpdHVkZSBkZXIgT2JlcnTDtm5lIG5haGUgZGVyIFJlc29uYW56ZnJlcXVlbnplbiBiZXNvbmRlcnMgZ3Jvw58uIAotIERpZXNlIFZva2FsdHJha3RyZXNvbmFuemVuIHdlcmRlbiAqKkZvcm1hbnRlbioqIChsYXQuIF9mb3JtYW5zXyA9IGJpbGRlbmQpIGdlbmFubnQuCiAgIC0gU3BpdHplbiAvIFBlYWtzIGFrdXN0aXNjaGVyIEVuZXJnaWUKCiMjIyMgV2ljaHRpZ3N0ZSBGb3JtYW50ZW4gZGVzIEFuc2F0enJvaHJzey5zbWFsbGVyfQoKLSBGw7xuZiAqKkZvcm1hbnRlbiBGMS1GNSoqIGbDvHIgZGVuIG1lbnNjaGxpY2hlbiAgU3RpbW1rbGFuZyByZWxldmFudC4KICAgLSAqKkYxKiogdW5kICoqRjIqKjogRXJrZW5uYmFya2VpdCB1bmQgUXVhbGl0w6R0IGRlciBWb2thbGUgKCoqVm9rYWxmb3JtYW50ZW4qKikuCiAgIC0gKipGMyAtIEY1Kio6IFRpbWJyZSAocGVyc8O2bmxpY2hlciBTdGltbWtsYW5nKSB1bmQgKipUcmFnZsOkaGlna2VpdCoqIGRlciBTdGltbWUuCgotIERpZSBGb3JtYW50ZnJlcXVlbnplbiBzaW5kIHZvbiBkZXIgKipMw6RuZ2UqKiB1bmQgKipXZWl0ZSoqIGRlcyBBbnNhdHpyb2hyZXMgYWJow6RuZ2lnLiAKCi0gQmVzb25kZXJzIGRpZSBXZWl0ZSBpc3Qgc3RhcmsgYWJow6RuZ2lnIHZvbiBLaWVmZXItIHVuZCBMaXBwZW7DtmZmbnVuZyBzb3dpZSBadW5nZW5mb3JtLgoKIyMjIyBWb2thbGZvcm1hbnRlbiBGMSArIEYyCgohW10oLi4vYXNzZXRzL1Zva2FsZm9ybWFudGVuJTIwKFJpY2h0ZXIpLnBuZyl7LnItc3RyZXRjaH0KCiMjIyMgVm9rYWxhdXNnbGVpY2gKCi0gQXVzZ2xlaWNoL0FuZ2xlaWNoIGRlciB2ZXJzY2hpZWRlbmVuIFZva2FsZm9ybWFudC1Lb25maWd1cmF0aW9uZW4uCiAgIC0gVm9rYWxkcmVpZWNrIHdpcmQgImtsZWluZXIiLgotIFppZWw6IGhvbW9nZW5lciBWb2thbGtsYW5nIG9obmUgIkF1c3JlacOfZXIiLiBBa3VzdGlzY2hlcyAiVm9rYWxsZWdhdG8iLgotIFdlc2VudGxpY2hlciBWb3JnYW5nOiBUaWVmc3RlbGx1bmcgZGVzIEtlaGxrb3BmZXMhCi0gV2FzIGlzdCBtaXQgVGV4dHZlcnN0w6RuZGxpY2hrZWl0PwoKOjo6ey5ub3Rlc30KTWF4aW1hbGUgRHJhbWF0aWsgZHVyY2ggTW9kaWZpa2F0aW9uIGRlcyBWb2thbHRyYWt0ZXMgaW0gR2VnZW5zYXR6IHp1IHZvbGxlciBUZXh0dmVyc3TDpG5kbGljaGtlaXQuCjo6OgoKIyMjIwoKIVtdKC4uL2Fzc2V0cy9Wb2thbGF1c2dsZWljaCUyMFN1bmRiZXJnJTIwKFJpY2h0ZXIpLnBuZykKCiMjIyMgRm9ybWFudGVuIEYzIC0gRjUKCjo6Ojp7LmNvbHVtbnN9Cgo6Ojp7LmNvbHVtbiB3aWR0aD0iNDAlIn0KLSBNYcOfZ2VibGljaCBmw7xyOiAKICAtIFRpbWJyZSAoU3RpbW1rbGFuZykKICAtIFN0aWxlbXBmaW5kZW4gKEtsYXNzaWsgZ2fDvC4gQ0NNKQogIC0gVHJhZ2bDpGhpZ2tlaXQKOjo6Cgo6Ojp7LmNvbHVtbiB3aWR0aD0iNjAlIiAuZnJhZ21lbnR9CiFbXSguLi9hc3NldHMvVGVzdC5wbmcpCjo6OgoKOjo6OgoKIyMgRm9ybWFudHN0cmF0ZWdpZW4ge2JhY2tncm91bmQtY29sb3I9IiMwRkEzQjEifQoKIyMjIyBUaWVmZSBTdGltbWVuOiBTw6RuZ2VyZm9ybWFudGNsdXN0ZXIgey5zbWFsbGVyfQoKLSBCZWkgbmljaHQgenUgZ3Jvw59lbSBPYmVydG9uYWJzdGFuZCBsYXNzZW4gc2ljaCBGb3JtYW50ZW4gKipGMyAtIEY1KiogImNsdXN0ZXJuIiA9IHp1c2FtbWVuc2NoaWViZW4uCi0gQW5nZW7DpGhlcnRlIEZvcm1hbnRlbiB2ZXJzdMOkcmtlbiBzaWNoIGFrdXN0aXNjaCAoV2VsbGVuYWRkaXRpb24pLgoKLiAuIC4KCiFbXSguLi9hc3NldHMvRm9ybWFudGNsdXN0ZXIlMjBuYWNoJTIwU3VuZGJlcmcucG5nKXt3aWR0aD0iNTAlIn0KCiMjIyMgV2llPyBUaWVmZSBLZWhsZSB1bmQgUGhhcnlueHdlaXRlIGVudHNjaGVpZGVuZAoKLSBUaWVmc3RlbGx1bmcgZGVyIEtlaGxlLgotIFF1ZXJzY2huaXR0IGRlcyBQaGFyeW54IChSYWNoZW4pIGRldXRsaWNoIHdlaXRlciBhbHMgS2VobGtvcGZlaW5nYW5nIChWZXJow6RsdG5pcyAqKjE6NioqKS4KICAgLSBJbnNiZXNvbmRlcmUgendpc2NoZW4gS2VobGRlY2tlbCB1bmQgQXJ5a25vcnBlbCAoIioqVmVzdGliw7xsIGRlciBLZWhsZSoqIikuCiAgIC0gQmVyZWljaCB3aXJrdCBhbHMgZWlnZW5lciBSZXNvbmF0b3IuCiAgIC0gQWt1c3Rpc2NoIGFiZ2Vrb3BwZWx0IHZvbSBSZXN0IGRlcyBBbnNhdHpyb2hyZXMuCgojIyMjICJWZXN0aWLDvGwgZGVyIEtlaGxlIgoKPGlmcmFtZSBkYXRhLXByZWxvYWQgY2xhc3M9InItc3RyZXRjaCIgc3JjPSJodHRwczovL2h1bWFuLmJpb2RpZ2l0YWwuY29tL3ZpZXdlci8/YmU9M1dyNSZ1aS1pbmZvPWZhbHNlJnVpLXNlYXJjaD1mYWxzZSZ1aS1yZXNldD10cnVlJnVpLWZ1bGxzY3JlZW49dHJ1ZSZ1aS1uYXY9ZmFsc2UmdWktdG9vbHM9dHJ1ZSZ1aS1oZWxwPWZhbHNlJnVpLWNoYXB0ZXItbGlzdD1mYWxzZSZ1aS1sYWJlbC1saXN0PXRydWUmdWktYW5hdG9teS1kZXNjcmlwdGlvbnM9ZmFsc2UmdWktdHV0b3JpYWw9ZmFsc2UmZGlzYWJsZS1zY3JvbGw9ZmFsc2UmdWFpZD01ZFZSZiI+PC9pZnJhbWU+CgoKIyMjIyBIb2hlIFN0aW1tZW46IEZvcm1hbnR0dW5pbmcKCi0gT2Z0IGhvaGUgR3J1bmR0w7ZuZSAoODAwIC0gMTAwMCBIeiksIGRhaGVyIHdlaXQgYXVzZWluYW5kZXJsaWVnZW5kZSBPYmVydMO2bmUuCgotIEZvcm1hbnRjbHVzdGVydW5nIHdlZ2VuIGdyw7bDn2VyZXIgU3ByZWl6dW5nIGRlciBPYmVydMO2bmUgbmljaHQgc2lubnZvbGwgbcO2Z2xpY2guCgotIEYxIGxpZWd0IGluIGhvaGVuIExhZ2VuIG9mdCAqKnVudGVyKiogR3J1bmRmcmVxdWVueiBGMCEKCi0gRGFoZXI6IFZlcnN0w6Rya3VuZyBkZXMgR3J1bmR0b25zIGR1cmNoIFZlcnNjaGllYnVuZyB2b24gRjEga25hcHAgb2JlcmhhbGIgdm9uIEYwLgoKIyMjIyBXaWU/IEVyd2VpdGVydW5nIEtpZWZlcsO2ZmZudW5nIHVuZCBNdW5kCgotIEFuaGViZW4gdm9uIEYxIGR1cmNoIMOWZmZudW5nIGlucyBrbGluZ2VuZGUgW2FdCi0gU29sbCBLbGFuZyAia2xhc3Npc2NoIiBibGVpYmVuOiBBbGxlIGFuZGVyZW4gVm9rYWxlIGluIGRlbiBob2hlbiBMYWdlbiBuaWNodCBzbyBkZXV0bGljaCBhcnRpa3VsaWVyYmFyL3ZlcnN0w6RuZGxpY2guCi0gQXVzZ2xlaWNoIFRleHR2ZXJzdMOkbmRsaWNoa2VpdCBkdXJjaCBrbGFyZSBLb25zb25hbnRlbi4gCi0gUHVibGlrdW0gZXJnw6RuenQgIlJlc3QiIHBzeWNob2FrdXN0aXNjaC4KCiMjIyMgRm9ybWFudHN0cmF0ZWdpZW4gZsO8ciBUcmFnZsOkaGlna2VpdAoKIVtdKC4uL2Fzc2V0cy9TJUMzJUE0bmdlcmZvcm1hbnQucG5nKQoKIyMjIyBGb3JtYW50c3Bla3RydW0gS2xhc3NpayBnZ8O8LiBDQ00KCiFbXSguLi9hc3NldHMvRm9ybWFudCUyMENDTSUyMEtsYXNzaWsucG5nKQoKIyMjIyBGcmFnZW4/CgohW10oLi4vYXNzZXRzL09tZWdhLmpwZyl7LnItc3RyZXRjaH0KCiMjIyMgUXVlbGxlbi9NZWRpZW4KCg=='), function(c) { return c.charCodeAt(0); })
+  );
+  window._input_filename = '/home/julian/Dokumente/Hochschulseminare/2026-12-08-geschichte4-akustik5/index.qmd';
+  </script>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" data-background-image="../assets/degas_la-repetition-de-chant_1877.png" data-background-opacity="0.4" data-background-size="cover" data-footer="Test" class="quarto-title-block center">
+  <h1 class="title">Akustik IV</h1>
+  <p class="subtitle">Didaktik/Methodik Gesang</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Julian Popken 
+</div>
+        <p class="quarto-title-affiliation">
+            HMTM Hannover
+          </p>
+    </div>
+</div>
+
+  <p class="date">08.12.2026</p>
+</section><section id="TOC">
+<nav role="doc-toc"> 
+<h2 id="toc-title">Inhalt</h2>
+<ul>
+<li class="fragment"><a href="#/wiederholung" id="/toc-wiederholung">Wiederholung</a></li>
+<li class="fragment"><a href="#/akustik-v" id="/toc-akustik-v">Akustik V</a></li>
+<li class="fragment"><a href="#/formantstrategien" id="/toc-formantstrategien">Formantstrategien</a></li>
+</ul>
+</nav>
+</section>
+<section>
+<section id="wiederholung" class="title-slide slide level2 center" data-background-image="../assets/degas_la-repetition-de-chant_1877.png" data-background-opacity="0.4">
+<h2>Wiederholung</h2>
+
+</section>
+<section id="praktische-methodik" class="title-slide slide level3 center" data-background-image="../assets/degas_la-repetition-de-chant_1877.png" data-background-opacity="0.4">
+<h3>Praktische Methodik</h3>
+
+</section>
+<section id="register-tonhöhen-männer--und-frauenstimmen" class="slide level4">
+<h4>Register / Tonhöhen Männer- und Frauenstimmen</h4>
+
+<img data-src="../assets/register-tonhoehe-tonleiter_rabine_1994.png" class="r-stretch"></section>
+
+<section id="akustik-iv" class="title-slide slide level3 center" data-background-image="../assets/degas_la-repetition-de-chant_1877.png" data-background-opacity="0.4">
+<h3>Akustik IV</h3>
+
+</section>
+<section id="vokaltraktmodelle" class="slide level4">
+<h4>Vokaltraktmodelle</h4>
+<iframe data-external="1" src="https://www.youtube.com/embed/2N5q85G3ydk?si=esWgP0W33oCOfFzQ&amp;t=312" width="100%" height="80%" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+</section>
+<section id="teiltöne-partialtöne-obertöne" class="slide level4">
+<h4>Teiltöne, Partialtöne, Obertöne</h4>
+<ul>
+<li class="fragment"><p>Durch Reflexionen entstehen Überlagerungen. Eine Saite oder Stimmlippe schwingt gleichzeitig nicht nur in der vollen Länge, sondern auch in der Hälfte, im Drittel etc.</p></li>
+<li class="fragment"><p>U. a. dadurch entstehen die <strong>Teiltöne</strong>, auch Partialtöne (inklusive des Grundtons!) oder Obertöne genannt.</p></li>
+</ul>
+</section>
+<section id="teilton-obertonreihe" class="slide level4">
+<h4>Teilton-/Obertonreihe</h4>
+<p><a href="../assets/Obertonreihe.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img data-src="../assets/Obertonreihe.png" style="width:80.0%"></a></p>
+<ul>
+<li class="fragment"><p>Bei der Zählung beachten: Der Grundton ist 1. Teilton, aber nicht 1. Oberton (sondern quasi „nullter“= F0, Grundtonfrequenz).</p></li>
+<li class="fragment"><p>Obertöne sind alle Töne oberhalb des Grundtons. Die Nummerierung der Obertöne ist daher immer um 1 niedriger als die der Teiltöne.</p></li>
+</ul>
+</section>
+<section id="faktoren-für-ausprägung-der-obertöne" class="slide level4">
+<h4>Faktoren für Ausprägung der Obertöne</h4>
+<ul>
+<li class="fragment">F0: Frequenz des Grundtons (=Grundfrequenz)</li>
+<li class="fragment">Amplitude/Lautstärke</li>
+<li class="fragment">Register auf Larynxebene (Voll-/Randstimme, Falsett etc.)</li>
+<li class="fragment">Stimmschluss (Schlussquotient u. a.)</li>
+<li class="fragment">Unterschiede Frauen-/Männerstimme?</li>
+</ul>
+</section>
+<section id="software-empfehlung-für-visualisierung-der-stimme" class="slide level4">
+<h4>Software-Empfehlung für Visualisierung der Stimme</h4>
+<ul>
+<li class="fragment">KTH Stockholm:
+<ul>
+<li class="fragment">RTSect (Schallspektrum)</li>
+<li class="fragment">Madde (Stimmsynthesizer)</li>
+</ul></li>
+</ul>
+<div class="fragment">
+<p>Download kostenfrei unter <a href="www.tolvan.com">www.tolvan.com</a></p>
+</div>
+</section>
+<section id="spektografie-bariton-a-200-hz-rtsect" class="slide level4">
+<h4>Spektografie Bariton [a] 200 Hz (RTsect)</h4>
+
+<img data-src="../assets/Rtsect A Bariton (Richter).png" class="r-stretch"></section>
+</section>
+<section>
+<section id="akustik-v" class="title-slide slide level2 center" data-background-image="../assets/degas_la-repetition-de-chant_1877.png" data-background-opacity="0.4">
+<h2>Akustik V</h2>
+
+</section>
+<section id="formanten" class="slide level4">
+<h4>Formanten</h4>
+<ul>
+<li class="fragment">Vokaltrakt: “Resonator mit Filterwirkung” (Richter 2012)</li>
+<li class="fragment">Überträgt bestimmte Frequenzen besser als andere.</li>
+<li class="fragment">Amplitude der Obertöne nahe der Resonanzfrequenzen besonders groß.</li>
+<li class="fragment">Diese Vokaltraktresonanzen werden <strong>Formanten</strong> (lat. <em>formans</em> = bildend) genannt.
+<ul>
+<li class="fragment">Spitzen / Peaks akustischer Energie</li>
+</ul></li>
+</ul>
+</section>
+<section id="wichtigste-formanten-des-ansatzrohrs" class="slide level4 smaller">
+<h4>Wichtigste Formanten des Ansatzrohrs</h4>
+<ul>
+<li class="fragment"><p>Fünf <strong>Formanten F1-F5</strong> für den menschlichen Stimmklang relevant.</p>
+<ul>
+<li class="fragment"><strong>F1</strong> und <strong>F2</strong>: Erkennbarkeit und Qualität der Vokale (<strong>Vokalformanten</strong>).</li>
+<li class="fragment"><strong>F3 - F5</strong>: Timbre (persönlicher Stimmklang) und <strong>Tragfähigkeit</strong> der Stimme.</li>
+</ul></li>
+<li class="fragment"><p>Die Formantfrequenzen sind von der <strong>Länge</strong> und <strong>Weite</strong> des Ansatzrohres abhängig.</p></li>
+<li class="fragment"><p>Besonders die Weite ist stark abhängig von Kiefer- und Lippenöffnung sowie Zungenform.</p></li>
+</ul>
+</section>
+<section id="vokalformanten-f1-f2" class="slide level4">
+<h4>Vokalformanten F1 + F2</h4>
+
+<img data-src="../assets/Vokalformanten (Richter).png" class="r-stretch"></section>
+<section id="vokalausgleich" class="slide level4">
+<h4>Vokalausgleich</h4>
+<ul>
+<li class="fragment">Ausgleich/Angleich der verschiedenen Vokalformant-Konfigurationen.
+<ul>
+<li class="fragment">Vokaldreieck wird “kleiner”.</li>
+</ul></li>
+<li class="fragment">Ziel: homogener Vokalklang ohne “Ausreißer”. Akustisches “Vokallegato”.</li>
+<li class="fragment">Wesentlicher Vorgang: Tiefstellung des Kehlkopfes!</li>
+<li class="fragment">Was ist mit Textverständlichkeit?</li>
+</ul>
+<aside class="notes">
+<p>Maximale Dramatik durch Modifikation des Vokaltraktes im Gegensatz zu voller Textverständlichkeit.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="section" class="slide level4">
+<h4></h4>
+<p><a href="../assets/Vokalausgleich Sundberg (Richter).png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img data-src="../assets/Vokalausgleich Sundberg (Richter).png"></a></p>
+</section>
+<section id="formanten-f3---f5" class="slide level4">
+<h4>Formanten F3 - F5</h4>
+<div class="columns">
+<div class="column" style="width:40%;">
+<ul>
+<li class="fragment">Maßgeblich für:
+<ul>
+<li class="fragment">Timbre (Stimmklang)</li>
+<li class="fragment">Stilempfinden (Klassik ggü. CCM)</li>
+<li class="fragment">Tragfähigkeit</li>
+</ul></li>
+</ul>
+</div><div class="column fragment" style="width:60%;">
+<p><a href="../assets/Test.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img data-src="../assets/Test.png"></a></p>
+</div></div>
+</section></section>
+<section>
+<section id="formantstrategien" class="title-slide slide level2 center" data-background-color="#0FA3B1">
+<h2>Formantstrategien</h2>
+
+</section>
+<section id="tiefe-stimmen-sängerformantcluster" class="slide level4 smaller">
+<h4>Tiefe Stimmen: Sängerformantcluster</h4>
+<ul>
+<li class="fragment">Bei nicht zu großem Obertonabstand lassen sich Formanten <strong>F3 - F5</strong> “clustern” = zusammenschieben.</li>
+<li class="fragment">Angenäherte Formanten verstärken sich akustisch (Wellenaddition).</li>
+</ul>
+<div class="fragment">
+<p><a href="../assets/Formantcluster nach Sundberg.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img data-src="../assets/Formantcluster nach Sundberg.png" style="width:50.0%"></a></p>
+</div>
+</section>
+<section id="wie-tiefe-kehle-und-pharynxweite-entscheidend" class="slide level4">
+<h4>Wie? Tiefe Kehle und Pharynxweite entscheidend</h4>
+<ul>
+<li class="fragment">Tiefstellung der Kehle.</li>
+<li class="fragment">Querschnitt des Pharynx (Rachen) deutlich weiter als Kehlkopfeingang (Verhältnis <strong>1:6</strong>).
+<ul>
+<li class="fragment">Insbesondere zwischen Kehldeckel und Aryknorpel (“<strong>Vestibül der Kehle</strong>”).</li>
+<li class="fragment">Bereich wirkt als eigener Resonator.</li>
+<li class="fragment">Akustisch abgekoppelt vom Rest des Ansatzrohres.</li>
+</ul></li>
+</ul>
+</section>
+<section id="vestibül-der-kehle" class="slide level4">
+<h4>“Vestibül der Kehle”</h4>
+<iframe data-preload="" class="r-stretch" src="https://human.biodigital.com/viewer/?be=3Wr5&amp;ui-info=false&amp;ui-search=false&amp;ui-reset=true&amp;ui-fullscreen=true&amp;ui-nav=false&amp;ui-tools=true&amp;ui-help=false&amp;ui-chapter-list=false&amp;ui-label-list=true&amp;ui-anatomy-descriptions=false&amp;ui-tutorial=false&amp;disable-scroll=false&amp;uaid=5dVRf">
+</iframe>
+</section>
+<section id="hohe-stimmen-formanttuning" class="slide level4">
+<h4>Hohe Stimmen: Formanttuning</h4>
+<ul>
+<li class="fragment"><p>Oft hohe Grundtöne (800 - 1000 Hz), daher weit auseinanderliegende Obertöne.</p></li>
+<li class="fragment"><p>Formantclusterung wegen größerer Spreizung der Obertöne nicht sinnvoll möglich.</p></li>
+<li class="fragment"><p>F1 liegt in hohen Lagen oft <strong>unter</strong> Grundfrequenz F0!</p></li>
+<li class="fragment"><p>Daher: Verstärkung des Grundtons durch Verschiebung von F1 knapp oberhalb von F0.</p></li>
+</ul>
+</section>
+<section id="wie-erweiterung-kieferöffnung-und-mund" class="slide level4">
+<h4>Wie? Erweiterung Kieferöffnung und Mund</h4>
+<ul>
+<li class="fragment">Anheben von F1 durch Öffnung ins klingende [a]</li>
+<li class="fragment">Soll Klang “klassisch” bleiben: Alle anderen Vokale in den hohen Lagen nicht so deutlich artikulierbar/verständlich.</li>
+<li class="fragment">Ausgleich Textverständlichkeit durch klare Konsonanten.</li>
+<li class="fragment">Publikum ergänzt “Rest” psychoakustisch.</li>
+</ul>
+</section>
+<section id="formantstrategien-für-tragfähigkeit" class="slide level4">
+<h4>Formantstrategien für Tragfähigkeit</h4>
+<p><a href="../assets/Sängerformant.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img data-src="../assets/Sängerformant.png"></a></p>
+</section>
+<section id="formantspektrum-klassik-ggü.-ccm" class="slide level4">
+<h4>Formantspektrum Klassik ggü. CCM</h4>
+<p><a href="../assets/Formant CCM Klassik.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9"><img data-src="../assets/Formant CCM Klassik.png"></a></p>
+</section>
+<section id="fragen" class="slide level4">
+<h4>Fragen?</h4>
+
+<img data-src="../assets/Omega.jpg" class="r-stretch"></section>
+<section id="quellenmedien" class="slide level4">
+<h4>Quellen/Medien</h4>
+
+
+<div class="reveal-header">
+<div class="header-logo" data-footer-logo-link="https://hmtm-hannover.de">
+<img data-src="">
+</div>
+<div class="sc-title">
+<p> </p>
+</div>
+<div class="header-text">
+<p> </p>
+</div>
+<div class="sb-title">
+<p> </p>
+</div>
+</div>
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<p><img src="../assets/00-HMTMH-Logo-1.png" class="slide-logo"></p>
+<div class="footer footer-default">
+<p>Geschichte IV + Akustik V | 08.12.2026 | Julian Popken</p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="../site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="../site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="../site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="../site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="../site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="../site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'chalkboard': {"buttons":false,"theme":"whiteboard"},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'none',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1050,
+
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Kopiert");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Kopiert");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+                // target, if specified
+                link.setAttribute("target", "_blank");
+                if (link.getAttribute("rel") === null) {
+                  link.setAttribute("rel", "noopener");
+                }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+    (function() {
+      let previousOnload = window.onload;
+      window.onload = () => {
+        if (previousOnload) {
+          previousOnload();
+        }
+        lightboxQuarto.on('slide_before_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          const href = trigger.getAttribute('href');
+          if (href !== null) {
+            const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+            if (imgEl !== null) {
+              const srcAttr = imgEl.getAttribute("src");
+              if (srcAttr && srcAttr.startsWith("data:")) {
+                slideConfig.href = srcAttr;
+              }
+            }
+          } 
+        });
+      
+        lightboxQuarto.on('slide_after_load', (data) => {
+          const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(slideNode);
+          }
+        });
+      
+      };
+      
+    })();
+              </script>
+    
+
+</body></html>
