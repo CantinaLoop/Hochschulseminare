@@ -57,12 +57,30 @@ format:
 reveal-plugins:
   - RevealConfetti
   - editable
+  - live-questions
 filters:
   - reveal-header
   - confetti
   - editable
+  - live-questions
   #- multibib
+live-questions:
+  server: https://seminare-live.julianpopken.com
+  session: test
 ---
+
+## Which language do you use most?
+
+::: {.poll #lang}
+- R
+- Python
+- Julia
+:::
+
+## One word for today's lecture?
+
+::: {.wordcloud #mood max-words=2}
+:::
 
 ## Wiederholung {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
 
