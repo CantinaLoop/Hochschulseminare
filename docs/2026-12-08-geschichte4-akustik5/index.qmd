@@ -69,19 +69,6 @@ live-questions:
   session: test
 ---
 
-## Which language do you use most?
-
-::: {.poll #lang}
-- R
-- Python
-- Julia
-:::
-
-## One word for today's lecture?
-
-::: {.wordcloud #mood max-words=2}
-:::
-
 ## Wiederholung {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
 
 
@@ -245,6 +232,203 @@ Maximale Dramatik durch Modifikation des Vokaltraktes im Gegensatz zu voller Tex
 #### Fragen?
 
 ![](../assets/Omega.jpg){.r-stretch}
+
+## Funktionskreise + Anatomie I {background-color="#0FA3B1"}
+
+#### Übersicht Funktionskreismodell
+
+![](../assets/Funktionskreise.png)
+
+#### Modellhaftes Arbeiten
+
+- Singen als hochkomplexer Vorgang benötigt Modelle zur Vereinfachung.
+
+- Trotzdem: "Landkarte nicht mit Landschaft verwechseln"!
+
+. . .
+
+**Bezug auf Funktionskreise**
+
+- Bereiche sind nicht völlig getrennt / isoliert steuerbar.
+
+- Nähern uns in Übungen etc. an einzelne Bereiche an. Sind aber nie ganz getrennt von einander steuerbar.
+
+## Funktionskreis Atmung {background-color="#0FA3B1"}
+
+#### Primäre Funktion
+
+- Gasaustausch in der Lunge
+  - Aufnahme von Sauerstoff (O2), Abgabe von Kohlendioxid (CO2).
+
+. . .
+
+**Aufbau Atmungsorgane**
+
+- Lungenflügel, Bronchien, Luftröhre (Trachea)
+
+- Brustkorb (Thorax) mit Rippen, Brustbein, Wirbelsäule
+
+- Zwischenrippenmuskulatur
+
+- Zwerchfell (Diaphragma)
+
+#### Atmungsorgane / Atemapparat
+
+::::{.columns}
+
+:::{.column width="50%" .fragment}
+![](../assets/Lunge%20(Richter%202012).png)
+:::
+
+:::{.column width="50%" .fragment}
+![](../assets/Atemapparat%20(Richter%202012).png)
+:::
+
+::::
+
+:::{.notes}
+- Hauptatemmuskeln: Zwerchfell + äußere Zwischenrippenmuskeln (heben an), also senken innere Zwischenrippenmuskeln.
+
+- Wie viele Rippen haben wir? 24 in zwei Paaren. Untere zwei gehen nicht ganz rum, wichtig fürs Singen, da schnelle Bewegung möglich. Costae fluctuantes.
+
+- Zwerchfell trennt Brust und Bauchraum. Besteht aus Muskulatur und Bindegewebe. Kuppelförmig. Am Rand des Rippenbogens angeheftet. Zwerchfellschenkel sind an die Lendenwirbel angeheftet. Hier entspringt auch der große Lendenmuskel M. psoas major. - Stärkste Hüftbeuger
+
+:::
+
+
+
+#### Modell Ruheatmung
+
+<iframe data-preload class="r-stretch" title="vimeo-player" src="https://player.vimeo.com/video/789714485?h=e2cfb9fae5" width="640" height="360" frameborder="0"    allowfullscreen></iframe>
+
+<span style="font-size: 20px">Quelle: <span style="font-style: italic">Martin, Lyyn & De Haas, Robin. www.coordinationrespiratoire.com</span></span>
+
+:::{.notes}
+- Einatmung aktiv, Ausatmung hier passiv
+:::
+
+#### "Doppelte Gleitbewegung"
+
+- Ausatmung: Rippen gleiten nach unten ("Eimerhenkelbewegung" ausgehend von Gelenken zwischen Rippen und Wirbeln).
+
+- Zwerchfell gleitet entlang der Rippen nach oben.
+
+. . .
+
+<iframe data-preload class="r-stretch" title="vimeo-player" src="https://player.vimeo.com/video/789714485?h=e2cfb9fae5" width="640" height="360" frameborder="0"    allowfullscreen></iframe>
+
+#### Lungenvolumina
+
+<img class="r-stretch" width="80%"src="https://dccdn.de/www.doccheck.com/data/v6/5x/fc/t7/bs/s9/lungenkapazita_t_2__md.jpg" alt="Lungenvolumina">
+
+<span style="font-size: 20px">Quelle: <span style="font-style: italic">DocCheck Flexikon:</span> <a style="font-style: italic" href="https://flexikon.doccheck.com/de/Residualvolumen" target="_blank">Residualvolumen</a></span>
+
+:::{.notes}
+Atemruhelage = Resting Expiratory Level (REL)
+:::
+
+#### Atmung: Terminologie
+
+- Bauchatmung (Zwerchfell): **Abdominalatmung**
+
+- Brustatmung (interkostale Muskeln): **Kostalatmung**
+
+- Kombinierte Atmung: **Kostoabdominale Atmung**
+
+#### Unterstützung trachealer Zug durch M. Psoas Major
+
+::::{.colums}
+
+:::{.column width="50%" .fragment}
+<img class="lightbox" src="https://p.turbosquid.com/ts-thumb/SQ/qANcn5/4cpDjiJG/tt/jpg/1454308535/1920x1080/turn_fit_q99/1625c5cd8e9c1171abcb0c3dbc89d9eb5f2c9d58/tt-54.jpg" alt="Zwerchfell und Lunge">
+:::
+
+:::{.column width="50%" .fragment}
+![](../assets/Psoas%20(Richter%202012).png){class="lightbox" width="55%"}
+:::
+
+::::
+
+#### Abwägung: Trachealer Zug und Rückstellkräfte im "tiefen" Einatmen 
+
+- Vorteil: Tiefes Zwerchfell und hohes Brustkorbvolumen fördert tiefe Kehle durch trachealen Zug.
+
+- Nachteil: Natürliche Rückstellkräfte werden stärker, je höher inspiratorisches Volumen (=mehr Einatmung. Vergleich mechanische Feder).
+
+  - Erfordert mehr "Stütze", um höheren Druck auf Glottisebene zu regulieren.
+
+#### "Atemstütze"!?
+
+- Umstrittener Begriff (Suggestion von Festigkeit u. a.) 
+
+- Alternativen: Support, Soutien, Appoggio (s. u.) 
+
+- Beschreibt alle Vorgänge, welche die Feinregulierung/Dosierung des Atems ermöglichen 
+
+- Ziel: Für die gewünschte Phonation optimaler subglottischer Druck
+
+- Vorschlag: Eigenes Begriffsverständnis immer erläutern können. In Prüfungen/Lehrproben Begriff reflektieren!
+
+#### Stütze = Feinregulierung des Atems beim Singen
+
+- Aufrechterhaltung der Einatemspannung vor allem zu Beginn der Phonation ("*Inalare la voce*").
+
+- Im Verlauf der Ausatmung nach Überschreiten der REL bewusste Luftabgabe.
+
+#### Appoggio
+
+- Ursprünglicher *Belcanto*-Begriff für Atemstützvorgang.
+
+- *appoggiarsi* (ital. sich anlehnen/stützen)
+    - *in petto* (in/an die Brust - Fokus auf Atemvorgang)
+    - *in nucca* (in/an den Nacken) - Fokus auf Weite/Ansatzräume
+    - *in testa* (in/an den Kopf) - Fokus auf Klangbildung
+
+#### Weitere Terminologie {.smaller}
+
+- *cantare sul fiato*
+  - Singen "auf dem Atem"
+  - klanglich ideal angepasste Atemgebung ohne zu "drücken"
+
+- *messa di voce*
+  - Schwellton auf einer Tonhöhe
+  - fortgeschrittene Übung, physiologisch schwer zu kontrollieren
+  - Ständige Feinabstimmung Atemdruck und Stimmlippenspannung.
+
+- *flow phonation*
+  - ähnlich *sul fiato*
+  - Optimale Atemregulation gemessen an Tonhöhe, -dauer und Lautstärke
+
+#### Mögliche Missverständnisse bei AnfängerInnen zum Atem
+
+- *"tief atmen"*
+   - passiert dann oft mit Gewalt / zu großem Volumen
+   - evtl. mit starkem Einatemgeräusch / faukaler Enge
+
+- *"nicht hochatmen"*
+   - richtig: keine Atmung mit Hilfe der Schlüsselbeine (Clavicularatmung)
+   - aber Rippen dürfen sich unbedingt bewegen!
+
+---
+
+- *"in den Bauch atmen"*
+   - als Bild einordnen!
+   - aufpassen, dass Bauch nicht rausgepresst wird
+   - rückmelden lassen, ob schräge (=besser) oder gerade (=ungünstiger) Bauchmuskeln beim Ausatmen stärker aktiv sind.
+
+#### Atemphysiologie: Perspektive beachten! {.smaller}
+
+- Welche "Brille" setze ich auf?
+   - akustisch?
+   - optisch?
+   - körperlich-kinästhetisch?
+   - ...?
+
+- Körperliche Sensation muss nicht physiologischem Vorgang entsprechen.
+
+- Bilder / Analogien sind nötig und erlaubt!
+
+- Vorschlag: Absolutismen und Ringen um Narrative vermeiden. Eigenes, für sich schlüssiges Vokabular finden und offen/neugierig bleiben.
 
 #### Quellen/Medien
 
