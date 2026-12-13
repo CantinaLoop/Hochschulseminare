@@ -1,0 +1,438 @@
+---
+title: Geschichte IV + Akustik VI
+subtitle: Didaktik/Methodik Gesang
+author: Julian Popken
+institute: HMTM Hannover
+date: 15 12 2026
+date-format: "DD.MM.YYYY"
+from: markdown+emoji
+#validate-yaml: true
+#citeproc: true
+bibliography: ../references.bib
+    #monografien: monografien.bib
+    #medien: medien.bib
+format: 
+   revealjs:
+       lang: de-DE
+       title-slide-attributes:
+         #data-background-color: "#0FA3B1"
+         data-footer: Test
+         data-background-image: "../assets/degas_la-repetition-de-chant_1877.png"
+         data-background-size: "cover"
+         data-background-opacity: "0.4"
+       #width: 1920
+       #height: 1020
+       slide-number: c
+       slide-level: 4
+       sc-sb-title: true
+       chalkboard:
+         buttons: false
+         theme: whiteboard
+       lightbox: true
+       #subtitle-as-header: true
+       #navigation-mode: vertical
+       controls-layout: bottom-right
+       controls-tutorial: true
+       toc: true
+       toc-depth: 2
+       toc-title: Inhalt
+       theme: hmtmh
+       #transition: slide
+       #transition-speed: fast
+       background-transition: fade
+       incremental: true
+       logo: ../assets/00-HMTMH-Logo-1.png
+       footer: Geschichte IV + Akustik VI | 15.12.2026 | Julian Popken
+       footer-logo-link: https://hmtm-hannover.de
+       #header: Einführung Didaktik/Methodik
+       #header-logo: ../assets/00-HMTMH-Logo-1.png
+       #header-logo-link: https://hmtm-hannover.de
+       auto-stretch: true
+       #center: true
+       #cap-location: margin
+       #link-external-icon: true
+       link-external-newwindow: true
+       reference-location: document
+       
+reveal-plugins:
+  - RevealConfetti
+  - editable
+  - live-questions
+filters:
+  - reveal-header
+  - confetti
+  - editable
+  - live-questions
+  #- multibib
+live-questions:
+  server: https://seminare-live.julianpopken.com
+  session: test
+---
+
+## Wiederholung {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+### Akustik V {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Formanten
+
+- Vokaltrakt: "Resonator mit Filterwirkung" (Richter 2012)
+- Überträgt bestimmte Frequenzen besser als andere.
+- Amplitude der Obertöne nahe der Resonanzfrequenzen besonders groß. 
+- Diese Vokaltraktresonanzen werden **Formanten** (lat. _formans_ = bildend) genannt.
+   - Spitzen / Peaks akustischer Energie
+
+#### Wichtigste Formanten des Ansatzrohrs{.smaller}
+
+- Fünf **Formanten F1-F5** für den menschlichen  Stimmklang relevant.
+   - **F1** und **F2**: Erkennbarkeit und Qualität der Vokale (**Vokalformanten**).
+   - **F3 - F5**: Timbre (persönlicher Stimmklang) und **Tragfähigkeit** der Stimme.
+
+- Die Formantfrequenzen sind von der **Länge** und **Weite** des Ansatzrohres abhängig. 
+
+- Besonders die Weite ist stark abhängig von Kiefer- und Lippenöffnung sowie Zungenform.
+
+#### Vokalformanten F1 + F2
+
+![](../assets/Vokalformanten%20(Richter).png){.r-stretch}
+
+#### Vokalausgleich
+
+- Ausgleich/Angleich der verschiedenen Vokalformant-Konfigurationen.
+   - Vokaldreieck wird "kleiner".
+- Ziel: homogener Vokalklang ohne "Ausreißer". Akustisches "Vokallegato".
+- Wesentlicher Vorgang: Tiefstellung des Kehlkopfes!
+- Was ist mit Textverständlichkeit?
+
+:::{.notes}
+Maximale Dramatik durch Modifikation des Vokaltraktes im Gegensatz zu voller Textverständlichkeit.
+:::
+
+####
+
+![](../assets/Vokalausgleich%20Sundberg%20(Richter).png)
+
+## Geschichte IV - "Erfindung der Oper"{background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Definition Oper
+
+> *“a union of poetry, drama, music, and stagecraft, all brought to life through performance. An opera (Italian for “work”) consists of a text or libretto (“little book”), a play usually in rhymed or unrhymed verse, combined with continuous or nearly continuous music, and is staged with scenery, costumes, and action.”*
+
+:::{style="font-size: 20px"}
+[@grout2019, S. 297]
+:::
+
+#### Oper: Zwei Ursprungsgeschichten (ca. 1600)
+
+- "Neue Erfindung": Versuch, die altgriechische Tragödie als gesungenes Drama wiederzubeleben
+
+- Verbindung bestehender Genres: Bühnenspiel (Intermedio), Tanz, Madrigale, Sologesang 
+
+. . .
+
+**Gattungszuordnung**
+
+- Verstanden als Mischung der antiken Dichtungsformen (Platon, Aristoteles): 
+
+- Als **Drama** bedient sich die Oper auch aus **Epik** und **Lyrik**. Gewichtung variiert über die Jahrzehnte
+
+:::{.notes}
+Ursprung und Gattungszuordnung
+• Die Oper wurde ursprünglich als Drama konzipiert.
+• Nach der antiken Einteilung von Platon und Aristoteles (bekannt im 16. und 17. Jahrhundert) gibt es drei Dichtungsarten:
+	• Epik: Ein Erzähler trägt die Geschichte vor (Figuren sprechen nur gelegentlich).
+	• Drama: Eine Geschichte wird auf der Bühne ausschließlich durch Worte und Handlungen der Figuren dargestellt.
+	• Lyrik: Ein kurzer Ausdruck von Gefühlen oder Bildern.
+• Streng genommen ist die Oper also ein Drama – sie bedient sich aber dennoch aus allen drei Gattungen. Genau das macht ihren Reiz aus.
+Das Zusammenspiel auf der Bühne
+• Lyrische Funktion: Die Figuren singen über ihre inneren Gefühle.
+• Epische Funktion: Die Figuren berichten von Ereignissen, die auf der Bühne nicht sichtbar sind, um ihre Handlungen zu erklären.
+Die Rolle der Musik
+• Verstärkung der Lyrik: Die Musik vertieft die Emotionen der Figuren.
+• Epische Erzählerstimme: Die Musik beschreibt den Schauplatz, kommentiert das Geschehen oder entlarvt sogar die Figuren (wie ein allwissender Erzähler).
+Dynamik und Wandel
+• Handlung und Affekt: Eine Tat löst bei einer anderen Figur ein Gefühl (Affekt) aus, was wiederum zu einer neuen Handlung führt. Diese Kettenreaktion treibt die Story voran und bietet Raum für ausdrucksstarke Musik.
+• Fazit: Wie stark Epik, Lyrik und Drama gewichtet werden, ändert sich je nach Epoche – das macht die Oper so vielseitig und faszinierend.
+:::
+
+#### Die Florentiner Camerata
+
+![](https://images.findagrave.com/photos/2026/23/9916593_353c54d8-ba56-4abe-a53c-51015e8d1d53.jpeg){.r-stretch}
+
+:::{style="font-size: 20px; margin-top: -20px"}
+Grab **Jacopo Peri**s (1561-1633) in der Basilika Santa Maria Novella in Florenz
+:::
+
+
+
+
+## Akustiv VI {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Formanten F3 - F5
+
+::::{.columns}
+
+:::{.column width="40%"}
+- Maßgeblich für: 
+  - Timbre (Stimmklang)
+  - Stilempfinden (Klassik ggü. CCM)
+  - Tragfähigkeit
+:::
+
+:::{.column width="60%" .fragment}
+![](../assets/Test.png)
+:::
+
+::::
+
+## Formantstrategien {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
+
+#### Tiefe Stimmen: Sängerformantcluster {.smaller}
+
+- Bei nicht zu großem Obertonabstand lassen sich Formanten **F3 - F5** "clustern" = zusammenschieben.
+- Angenäherte Formanten verstärken sich akustisch (Wellenaddition).
+
+. . .
+
+![](../assets/Formantcluster%20nach%20Sundberg.png){width="50%"}
+
+#### Wie? Tiefe Kehle und Pharynxweite entscheidend
+
+- Tiefstellung der Kehle.
+- Querschnitt des Pharynx (Rachen) deutlich weiter als Kehlkopfeingang (Verhältnis **1:6**).
+   - Insbesondere zwischen Kehldeckel und Aryknorpel ("**Vestibül der Kehle**").
+   - Bereich wirkt als eigener Resonator.
+   - Akustisch abgekoppelt vom Rest des Ansatzrohres.
+
+#### "Vestibül der Kehle"
+
+<iframe data-preload class="r-stretch" src="https://human.biodigital.com/viewer/?be=3Wr5&ui-info=false&ui-search=false&ui-reset=true&ui-fullscreen=true&ui-nav=false&ui-tools=true&ui-help=false&ui-chapter-list=false&ui-label-list=true&ui-anatomy-descriptions=false&ui-tutorial=false&disable-scroll=false&uaid=5dVRf"></iframe>
+
+
+#### Hohe Stimmen: Formanttuning
+
+- Oft hohe Grundtöne (800 - 1000 Hz), daher weit auseinanderliegende Obertöne.
+
+- Formantclusterung wegen größerer Spreizung der Obertöne nicht sinnvoll möglich.
+
+- F1 liegt in hohen Lagen oft **unter** Grundfrequenz F0!
+
+- Daher: Verstärkung des Grundtons durch Verschiebung von F1 knapp oberhalb von F0.
+
+#### Wie? Erweiterung Kieferöffnung und Mund
+
+- Anheben von F1 durch Öffnung ins klingende [a]
+- Soll Klang "klassisch" bleiben: Alle anderen Vokale in den hohen Lagen nicht so deutlich artikulierbar/verständlich.
+- Ausgleich Textverständlichkeit durch klare Konsonanten. 
+- Publikum ergänzt "Rest" psychoakustisch.
+
+#### Formantstrategien für Tragfähigkeit
+
+![](../assets/S%C3%A4ngerformant.png)
+
+#### Formantspektrum Klassik ggü. CCM
+
+![](../assets/Formant%20CCM%20Klassik.png)
+
+#### Fragen?
+
+![](../assets/Omega.jpg){.r-stretch}
+
+## Funktionskreise + Anatomie I {background-color="#0FA3B1"}
+
+#### Übersicht Funktionskreismodell
+
+![](../assets/Funktionskreise.png)
+
+#### Modellhaftes Arbeiten
+
+- Singen als hochkomplexer Vorgang benötigt Modelle zur Vereinfachung.
+
+- Trotzdem: "Landkarte nicht mit Landschaft verwechseln"!
+
+. . .
+
+**Bezug auf Funktionskreise**
+
+- Bereiche sind nicht völlig getrennt / isoliert steuerbar.
+
+- Nähern uns in Übungen etc. an einzelne Bereiche an. Sind aber nie ganz getrennt von einander steuerbar.
+
+## Funktionskreis Atmung {background-color="#0FA3B1"}
+
+#### Primäre Funktion
+
+- Gasaustausch in der Lunge
+  - Aufnahme von Sauerstoff (O2), Abgabe von Kohlendioxid (CO2).
+
+. . .
+
+**Aufbau Atmungsorgane**
+
+- Lungenflügel, Bronchien, Luftröhre (Trachea)
+
+- Brustkorb (Thorax) mit Rippen, Brustbein, Wirbelsäule
+
+- Zwischenrippenmuskulatur
+
+- Zwerchfell (Diaphragma)
+
+#### Atmungsorgane / Atemapparat
+
+::::{.columns}
+
+:::{.column width="50%" .fragment}
+![](../assets/Lunge%20(Richter%202012).png)
+:::
+
+:::{.column width="50%" .fragment}
+![](../assets/Atemapparat%20(Richter%202012).png)
+:::
+
+::::
+
+:::{.notes}
+- Hauptatemmuskeln: Zwerchfell + äußere Zwischenrippenmuskeln (heben an), also senken innere Zwischenrippenmuskeln.
+
+- Wie viele Rippen haben wir? 24 in zwei Paaren. Untere zwei gehen nicht ganz rum, wichtig fürs Singen, da schnelle Bewegung möglich. Costae fluctuantes.
+
+- Zwerchfell trennt Brust und Bauchraum. Besteht aus Muskulatur und Bindegewebe. Kuppelförmig. Am Rand des Rippenbogens angeheftet. Zwerchfellschenkel sind an die Lendenwirbel angeheftet. Hier entspringt auch der große Lendenmuskel M. psoas major. - Stärkste Hüftbeuger
+
+:::
+
+
+
+#### Modell Ruheatmung
+
+<iframe data-preload class="r-stretch" title="vimeo-player" src="https://player.vimeo.com/video/789714485?h=e2cfb9fae5" width="640" height="360" frameborder="0"    allowfullscreen></iframe>
+
+<span style="font-size: 20px">Quelle: <span style="font-style: italic">Martin, Lyyn & De Haas, Robin. www.coordinationrespiratoire.com</span></span>
+
+:::{.notes}
+- Einatmung aktiv, Ausatmung hier passiv
+:::
+
+#### "Doppelte Gleitbewegung"
+
+- Ausatmung: Rippen gleiten nach unten ("Eimerhenkelbewegung" ausgehend von Gelenken zwischen Rippen und Wirbeln).
+
+- Zwerchfell gleitet entlang der Rippen nach oben.
+
+. . .
+
+<iframe data-preload class="r-stretch" title="vimeo-player" src="https://player.vimeo.com/video/789714485?h=e2cfb9fae5" width="640" height="360" frameborder="0"    allowfullscreen></iframe>
+
+#### Lungenvolumina
+
+<img class="r-stretch" width="80%"src="https://dccdn.de/www.doccheck.com/data/v6/5x/fc/t7/bs/s9/lungenkapazita_t_2__md.jpg" alt="Lungenvolumina">
+
+<span style="font-size: 20px">Quelle: <span style="font-style: italic">DocCheck Flexikon:</span> <a style="font-style: italic" href="https://flexikon.doccheck.com/de/Residualvolumen" target="_blank">Residualvolumen</a></span>
+
+:::{.notes}
+Atemruhelage = Resting Expiratory Level (REL)
+:::
+
+#### Atmung: Terminologie
+
+- Bauchatmung (Zwerchfell): **Abdominalatmung**
+
+- Brustatmung (interkostale Muskeln): **Kostalatmung**
+
+- Kombinierte Atmung: **Kostoabdominale Atmung**
+
+#### Unterstützung trachealer Zug durch M. Psoas Major
+
+::::{.colums}
+
+:::{.column width="50%" .fragment}
+<img class="lightbox" src="https://p.turbosquid.com/ts-thumb/SQ/qANcn5/4cpDjiJG/tt/jpg/1454308535/1920x1080/turn_fit_q99/1625c5cd8e9c1171abcb0c3dbc89d9eb5f2c9d58/tt-54.jpg" alt="Zwerchfell und Lunge">
+:::
+
+:::{.column width="50%" .fragment}
+![](../assets/Psoas%20(Richter%202012).png){class="lightbox" width="55%"}
+:::
+
+::::
+
+#### Abwägung: Trachealer Zug und Rückstellkräfte im "tiefen" Einatmen 
+
+- Vorteil: Tiefes Zwerchfell und hohes Brustkorbvolumen fördert tiefe Kehle durch trachealen Zug.
+
+- Nachteil: Natürliche Rückstellkräfte werden stärker, je höher inspiratorisches Volumen (=mehr Einatmung. Vergleich mechanische Feder).
+
+  - Erfordert mehr "Stütze", um höheren Druck auf Glottisebene zu regulieren.
+
+#### "Atemstütze"!?
+
+- Umstrittener Begriff (Suggestion von Festigkeit u. a.) 
+
+- Alternativen: Support, Soutien, Appoggio (s. u.) 
+
+- Beschreibt alle Vorgänge, welche die Feinregulierung/Dosierung des Atems ermöglichen 
+
+- Ziel: Für die gewünschte Phonation optimaler subglottischer Druck
+
+- Vorschlag: Eigenes Begriffsverständnis immer erläutern können. In Prüfungen/Lehrproben Begriff reflektieren!
+
+#### Stütze = Feinregulierung des Atems beim Singen
+
+- Aufrechterhaltung der Einatemspannung vor allem zu Beginn der Phonation ("*Inalare la voce*").
+
+- Im Verlauf der Ausatmung nach Überschreiten der REL bewusste Luftabgabe.
+
+#### Appoggio
+
+- Ursprünglicher *Belcanto*-Begriff für Atemstützvorgang.
+
+- *appoggiarsi* (ital. sich anlehnen/stützen)
+    - *in petto* (in/an die Brust - Fokus auf Atemvorgang)
+    - *in nucca* (in/an den Nacken) - Fokus auf Weite/Ansatzräume
+    - *in testa* (in/an den Kopf) - Fokus auf Klangbildung
+
+#### Weitere Terminologie {.smaller}
+
+- *cantare sul fiato*
+  - Singen "auf dem Atem"
+  - klanglich ideal angepasste Atemgebung ohne zu "drücken"
+
+- *messa di voce*
+  - Schwellton auf einer Tonhöhe
+  - fortgeschrittene Übung, physiologisch schwer zu kontrollieren
+  - Ständige Feinabstimmung Atemdruck und Stimmlippenspannung.
+
+- *flow phonation*
+  - ähnlich *sul fiato*
+  - Optimale Atemregulation gemessen an Tonhöhe, -dauer und Lautstärke
+
+#### Mögliche Missverständnisse bei AnfängerInnen zum Atem
+
+- *"tief atmen"*
+   - passiert dann oft mit Gewalt / zu großem Volumen
+   - evtl. mit starkem Einatemgeräusch / faukaler Enge
+
+- *"nicht hochatmen"*
+   - richtig: keine Atmung mit Hilfe der Schlüsselbeine (Clavicularatmung)
+   - aber Rippen dürfen sich unbedingt bewegen!
+
+---
+
+- *"in den Bauch atmen"*
+   - als Bild einordnen!
+   - aufpassen, dass Bauch nicht rausgepresst wird
+   - rückmelden lassen, ob schräge (=besser) oder gerade (=ungünstiger) Bauchmuskeln beim Ausatmen stärker aktiv sind.
+
+#### Atemphysiologie: Perspektive beachten! {.smaller}
+
+- Welche "Brille" setze ich auf?
+   - akustisch?
+   - optisch?
+   - körperlich-kinästhetisch?
+   - ...?
+
+- Körperliche Sensation muss nicht physiologischem Vorgang entsprechen.
+
+- Bilder / Analogien sind nötig und erlaubt!
+
+- Vorschlag: Absolutismen und Ringen um Narrative vermeiden. Eigenes, für sich schlüssiges Vokabular finden und offen/neugierig bleiben.
+
+#### Quellen/Medien
+
