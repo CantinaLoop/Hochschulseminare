@@ -162,8 +162,89 @@ Dynamik und Wandel
 Grab **Jacopo Peri**s (1561-1633) in der Basilika Santa Maria Novella in Florenz
 :::
 
+#### Die Florentiner Camerata {.smaller}
+
+- **Graf Bardi** (später **Graf Corsi**) veranstaltet in Florenz ab den frühen 1570ern Akademien zur Diskussion über die Künste, Literatur und Wissenschaft. Wohl von **Caccini** später **Camerata** genannt (Vereinigung, Gesellschaft)
+
+- Mitglieder u.a.
+
+. . .
+
+**Vincenzo Galilei** (c.1520-1591) \
+**Giulio Caccini** (1551-1618) \
+evtl. **Jacopo Peri** (1561-1633) \
+
+- Berühmt "falsche" Grundidee **Girolamo Mei**s (1519-1594): Im antiken Griechenland seien Tragödien in einzelner, durchgehend gesungener Melodie (solo oder chorisch) mit starken Affekten aufgeführt worden
+
+- Galilei propagiert daraufhin neuen Typ der **Monodie**: Begleiteter Sologesang, im Melodieverlauf rein dem Textausdruck und -verständnis folgend.
+
+:::{.notes}
+Galilei was advocating a type of monody, a term used by modern historians to embrace all the styles of accompanied solo singing practiced in the late sixteenth and early seventeenth centuries (as distinct from monophony, which is unaccompanied melody).
+:::
+
+#### Caccini: Le nuove musiche (1602) {.smaller}
+
+::::{.columns}
+
+:::{.column width="50%" .fragment}
+- Werke für Sologesang und Continuo (=Monodien), verfasst in den 1580ern und 90ern. Veröffentlicht als Sammlung "**Le nuove musiche**" 1602
+
+- Caccini benannte Werke mit strophischem Text *Arien*, alle anderen *Magdrigale* (bez. heute als  *Solomadrigal*)
+
+- Vorwort enthält Anweisungen zur Ausführung der Verzierungen (*passaggi*). Damit auch eines der **frühesten gesangspädagogischen Werke**
+
+- "*nobile sprezzatura del canto*"
+:::
+
+:::{.column width="40%"}
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Caccini_-_le_nuove_musiche.jpg/500px-Caccini_-_le_nuove_musiche.jpg?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=thumbnail)
+:::
+
+::::
+
+#### Zitat Caccini
+
+> "Es gibt einleuchtende Gründe, weswegen ich die kontrapunktische Musik nicht sonderlich schätze, denn sie zerstört den Zusammenhang der Worte und das Versmaß der Dichtung, indem bald Silben verlängert, bald verkürzt werden, nur um den Gesetzen des Kontrapunkts gerecht zu werden. Es ist ein wahres Zerfleischen der Poesie, was in der kontrapunktischen Musik geschieht."
+
+#### Zitat Caccini
+
+> "Da kam der Gedanke, eine Art Gesang gewissermaßen einer harmonischen Rede gleich aufzuführen, wobei ich eine gewisse edle Verachtung des Gesangs an den Tag legte, hin und wieder einige gewisse Dissonanzen berührte und den Bass aber ruhen ließ, ausgenommen da, wo ich irgendeinen Affekt ausdrücken wollte."
+
+#### Caccini: Amarilli mia bella
+
+{{< video https://www.youtube.com/watch?v=d_P11psVDrs&list=RDd_P11psVDrs&start_radio=1 width="800" height="600" >}}
+
+#### Erste Opern {.smaller}
+
+::::{.columns}
+
+:::{.column width="50%" .fragment}
+- Heutiger Opernbegriff damals vor allem *melodramma* genannt
+
+- Sänger und Komponist **Jacopo Peri** (1561-1633):
+
+- **La Dafne** 1598 ("Die" erste Oper. Heute nur Fragmente erhalten)
+
+- **L'Euridice** 1600 (die früheste, vollständig erhaltene Oper)
+
+- Entwicklung des **rezitativischen Stils**
 
 
+:::
+
+:::{.column width="40%"}
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Jacopo_Peri.jpg/960px-Jacopo_Peri.jpg?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=thumbnail)
+
+:::{style="font-size: 20px; margin-top: -20px"}
+Sänger Peri als Arion in seinem fünten *intermedio*, 1589
+:::
+:::
+
+::::
+
+#### Ausschnitte aus *Dafne*
+
+{{< video https://www.youtube.com/watch?v=b58eUcdAK78 width="800" height="500" >}}
 
 ## Akustiv VI {background-image="../assets/degas_la-repetition-de-chant_1877.png" background-opacity="0.4"}
 
